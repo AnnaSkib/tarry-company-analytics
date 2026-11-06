@@ -1,0 +1,113 @@
+
+Table DimCalendar {
+  Year int
+  Quarter varchar(2)
+  MonthNumber int
+  MonthName varchar(20)
+  YearMonth varchar(7)
+  YearMonthSort int
+  DayOfMonth int
+  DayOfWeek varchar(10)
+  Date date [pk, not null]
+  MonthStart date
+}
+
+Table DimCustomer {
+  CustomerID varchar(50) [pk, not null]
+  RegionID varchar(10) [not null]
+  CustomerName nvarchar(500)
+  PropertyTypeID varchar(10) [not null]
+}
+
+Table DimProducts {
+  ProductID varchar(10) [pk, not null]
+  ProductName nvarchar(100)
+  TeamID varchar(10)
+}
+
+Table DimPropertyType {
+  PropertyTypeID varchar(10) [pk, not null]
+  PropertyTypeName nvarchar(100)
+}
+
+Table DimRegion {
+  RegionID varchar(10) [pk, not null]
+  RegionName nvarchar(100)
+}
+
+Table DimSalesRep {
+  SalesRepID varchar(10) [pk, not null]
+  TeamID varchar(10)
+  SalesRepName nvarchar(100)
+}
+
+Table DimTeams {
+  TeamID varchar(10) [pk, not null]
+  TeamName nvarchar(100)
+}
+
+Table FactRenewalOpportunities {
+  RenewalOpportunityID varchar(100) [pk, not null]
+  SubscriptionID varchar(50)
+  SalesRepID varchar(10) [not null]
+  DueDate date
+  Outcome varchar(100)
+  OutcomeDate date
+  DiscountOffered decimal
+}
+
+Table FactSales {
+  SaleID varchar(100) [pk, not null]
+  SaleDate date
+  SalesRepID varchar(10) [not null]
+  CustomerID varchar(50) [not null]
+  ProductID varchar(10) [not null]
+  Quantity int
+  UnitPrice decimal
+  Discount decimal
+}
+
+Table FactSubscription {
+  SubscriptionID varchar(50) [pk, not null]
+  CustomerID varchar(50)
+  StartDate date
+  EndDate date
+  PreviousSubscriptionID varchar(50)
+  SubscriptionOrigin varchar(50)
+}
+
+Table FactTargets {
+  TeamID varchar(10) [not null]
+  SalesRepID varchar(10) [not null]
+  TargetYear smallint [not null]
+  TargetMonth tinyint [not null]
+  TargetAmount decimal [not null]
+  TargetQuantity int
+  TargetConversion decimal
+  TargetMonthStart date [not null]
+
+  indexes {
+    (SalesRepID, TargetYear, TargetMonth) [pk]
+  }
+}
+
+// Foreign key relationships
+
+Ref: DimCustomer.PropertyTypeID > DimPropertyType.PropertyTypeID
+Ref: DimCustomer.RegionID > DimRegion.RegionID
+
+Ref: DimProducts.TeamID >? DimTeams.TeamID
+Ref: DimSalesRep.TeamID >? DimTeams.TeamID
+
+Ref: FactRenewalOpportunities.SalesRepID > DimSalesRep.SalesRepID
+Ref: FactRenewalOpportunities.SubscriptionID > FactSubscription.SubscriptionID
+Ref: FactSales.SaleDate >? DimCalendar.Date
+Ref: FactSales.CustomerID > DimCustomer.CustomerID
+Ref: FactSales.ProductID > DimProducts.ProductID
+Ref: FactSales.SalesRepID > DimSalesRep.SalesRepID
+
+Ref: FactSubscription.CustomerID >? DimCustomer.CustomerID
+Ref: FactSubscription.PreviousSubscriptionID >? FactSubscription.SubscriptionID
+
+Ref: FactTargets.TargetMonthStart > DimCalendar.Date
+Ref: FactTargets.SalesRepID > DimSalesRep.SalesRepID
