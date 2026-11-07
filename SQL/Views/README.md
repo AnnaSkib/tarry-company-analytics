@@ -1,0 +1,70 @@
+# Views
+
+##  Cel i przeznaczenie
+
+Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
+
+- uproszczenie logiki raportowej
+- przygotowanie danych do analizy biznesowej
+- ograniczenie złożoności zapytań
+- zwiększenie czytelności i możliwości ponownego wykorzystania logiki SQL
+
+
+
+
+##  Spis widoków
+
+| # | Widok | Obszar biznesowy |
+|---|---|---|
+| 1 | vw_Sales_Detailed | Transakcje |
+| 2 | vw_Sales_By_Team_Monthly | Zespoły |
+| 3 | vw_Sales_By_Region_Monthly | Regiony |
+| 4 | vw_SalesRep_Performance | Handlowcy |
+| 5 | vw_Target_Performance | Targety |
+| 6 | vw_Customer_Performance | Klienci |
+| 7 | vw_Product_Performance | Produkty |
+| 8 | vw_Renewal_Performance | Retencja |
+| 9 | vw_Sales_Discount_Performance | Rabaty |
+
+
+
+
+##  Opis widoków
+
+- vw_Sales_Detailed : Szczegółowy widok transakcyjny wzbogacony o informacje o produktach i zespołach sprzedażowych oraz obliczenia wartości sprzedaży.
+
+- vw_Sales_By_Team_Monthly : Miesięczna analiza sprzedaży według zespołów, obejmująca przychody brutto i netto, liczbę transakcji oraz procentowy udział zespołu w miesięcznym przychodzie netto.
+
+- vw_Sales_By_Region_Monthly : Miesięczna analiza sprzedaży według regionów, obejmująca przychody brutto i netto, liczbę transakcji, unikalnych klientów oraz procentowy udział regionu w miesięcznym przychodzie netto.
+
+- vw_SalesRep_Performance : Analiza rocznych wyników handlowców, obejmująca ranking w obrębie zespołu, średnią wartość transakcji oraz porównanie przychodów ze średnią zespołu.
+
+- vw_Target_Performance : Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca porównanie rzeczywistej sprzedaży z założonym celem, odchylenie od targetu oraz procent jego realizacji.
+
+- vw_Customer_Performance : Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu oraz segmentację klientów według wartości wygenerowanej sprzedaży netto
+
+- vw_Product_Performance : Miesięczna analiza sprzedaży według produktów, obejmująca przychody brutto i netto, liczbę transakcji oraz średnią wartość transakcji.
+
+- vw_Renewal_Performance :  Miesięczna analiza wyników odnowień subskrypcji według handlowców, obejmująca liczbę szans na odnowienie, liczbę skutecznych odnowień oraz współczynnik konwersji.
+
+- vw_Sales_Discount_Performance : Miesięczna analiza rabatów według handlowców i zespołów, obejmująca liczbę transakcji, udział transakcji z rabatem, wartość udzielonych rabatów, przychody brutto i netto, średni poziom rabatu oraz ranking handlowców w obrębie zespołu.
+
+
+
+
+##  Wykorzystanie
+
+Widoki stanowią warstwę raportową projektu Tarry Company i zostały przygotowane w celu uproszczenia analizy danych oraz ograniczenia złożoności logiki raportowej.
+
+Na ich podstawie możliwe jest monitorowanie:
+
+- sprzedaży i przychodów,
+- realizacji targetów sprzedażowych,
+- efektywności handlowców i zespołów,
+- wyników regionów sprzedażowych,
+- skuteczności odnowień subskrypcji,
+- wartości i segmentacji klientów,
+- wyników sprzedażowych produktów,
+- polityki rabatowej handlowców.
+
+Widoki mogą być wykorzystywane bezpośrednio w zapytaniach SQL oraz jako źródło danych dla raportów Power BI.
