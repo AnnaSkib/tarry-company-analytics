@@ -2,35 +2,32 @@
 
 ## Cel analizy
 
-Celem analizy było określenie, jaki udział w całkowitych przychodach firmy generuje każdy segment klientów oraz wskazanie segmentów o największym znaczeniu dla wyników sprzedażowych.
-
+Celem analizy było określenie, jaki udział w całkowitej sprzedaży netto firmy generuje każdy segment klientów, a także zidentyfikowanie grup o największym znaczeniu dla wyników sprzedażowych. Dodatkowo analiza miała na celu porównanie wartości sprzedaży przypadającej na pojedynczego klienta w poszczególnych segmentach.
 
 ## Zastosowane podejście
 
 - Agregacja wartości sprzedaży netto oraz liczby klientów według segmentów.
-
-- Obliczenie procentowego udziału każdego segmentu w całkowitych przychodach.
-
+- Obliczenie procentowego udziału każdego segmentu w całkowitej sprzedaży netto.
 - Porównanie segmentów pod względem generowanej wartości sprzedaży.
-
-- Analiza minimalnej i maksymalnej wartości sprzedaży netto przypadającej na klienta w każdym segmencie.
-
+- Obliczenie średniej, minimalnej i maksymalnej wartości sprzedaży netto przypadającej na klienta w każdym segmencie.
+- Ocena dysproporcji pomiędzy udziałem segmentów w bazie klientów a ich wkładem w sprzedaż firmy.
 
 ## Wnioski biznesowe
 
-- Medium Value generuje największą część przychodów – 37,04%. To jednocześnie największy segment pod względem liczby klientów: 1 848 osób, czyli około 39,62% wszystkich klientów.
+**Medium Value:** Segment generuje największą część sprzedaży netto – 37,04%. Jest również drugim pod względem liczebności segmentem, obejmującym 1 848 klientów (39,62% bazy). Średnia wartość sprzedaży netto na klienta wynosi 7 296,68 PLN.
 
-- Strategic to niewielki, ale bardzo istotny przychodowo segment. Obejmuje zaledwie 149 klientów (3,19% bazy), a generuje aż 30,38% całkowitych przychodów. To szczególnie interesująca grupa z punktu widzenia wartości biznesowej klientów.
+**Strategic:** To najmniejszy segment pod względem liczby klientów – zaledwie 149 osób (3,19% bazy), a jednocześnie drugi największy pod względem udziału w sprzedaży, generujący 30,38% całkowitej wartości sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 74 234,35 PLN, co jest zdecydowanie najwyższym wynikiem spośród wszystkich segmentów. Wartość ta jest ponad dziesięciokrotnie wyższa niż w segmencie Medium Value.
 
-- Low Value to najliczniejszy segment – 2 353 klientów (50,45% bazy). Mimo że stanowi ponad połowę klientów, odpowiada tylko za 17,63% przychodów. Pokazuje to dużą dysproporcję między liczebnością segmentu a jego wkładem w sprzedaż.
+**Low Value:** Najliczniejszy segment, obejmujący 2 353 klientów (50,45% bazy), odpowiada jedynie za 17,63% sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 2 726,94 PLN – najmniej spośród wszystkich segmentów. Pokazuje to wyraźną dysproporcję pomiędzy liczebnością tej grupy a jej wkładem w wyniki sprzedażowe.
 
-- High Value odpowiada za 14,95% przychodów, mimo że obejmuje tylko 314 klientów (6,73% bazy).
+**High Value:** Segment obejmuje 314 klientów (6,73% bazy) i generuje 14,95% sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 17 328,21 PLN, czyli ponad dwukrotnie więcej niż w segmencie Medium Value.
 
-Insight biznesowy:
+**Zróżnicowanie wartości klientów:** Zakresy wartości sprzedaży netto na klienta w poszczególnych segmentach nie nakładają się na siebie. Najwyższa wartość w segmencie Low Value wynosi 4 798 PLN, podczas gdy najniższa w Medium Value to 4 800 PLN. Podobnie wyraźne granice występują pomiędzy pozostałymi segmentami.
 
-Przychody firmy są nierównomiernie rozłożone pomiędzy segmentami klientów. Niewielki segment Strategic generuje niemal jedną trzecią całkowitych przychodów, podczas gdy najliczniejszy segment Low Value odpowiada za stosunkowo niewielką ich część.
+## Insight biznesowy
 
-Wyniki wskazują, że niewielka grupa klientów ma nieproporcjonalnie duży wpływ na wyniki finansowe firmy. Z perspektywy biznesowej oznacza to potrzebę szczególnego dbania o relacje z klientami Strategic, przy jednoczesnym poszukiwaniu możliwości zwiększania wartości sprzedaży w segmencie Low Value.
+Wyniki pokazują, że wartość biznesowa klientów jest silnie skoncentrowana w niewielkiej części bazy. Segment Strategic, obejmujący zaledwie 3,19% klientów, generuje aż 30,38% sprzedaży netto. Średnia wartość sprzedaży przypadająca na jednego klienta w tej grupie przekracza 74 tys. PLN, co znacząco wyróżnia ją na tle pozostałych segmentów.
 
+Z drugiej strony połowę bazy klientów stanowi segment Low Value, który odpowiada jedynie za 17,63% sprzedaży netto. Oznacza to, że sama liczebność segmentu nie przekłada się bezpośrednio na jego znaczenie przychodowe.
 
-
+Z perspektywy zarządczej wyniki wskazują na dwa istotne kierunki działań: utrzymanie relacji z klientami Strategic, którzy mają szczególnie duży wpływ na wyniki firmy, oraz poszukiwanie możliwości zwiększania wartości sprzedaży w segmencie Low Value. Warto również monitorować segment High Value jako grupę o istotnym potencjale sprzedażowym.
