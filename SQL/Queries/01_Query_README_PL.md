@@ -14,15 +14,15 @@ Celem analizy było określenie, jaki udział w całkowitej sprzedaży netto fir
 
 ## Wnioski biznesowe
 
-**Medium Value:** Segment generuje największą część sprzedaży netto – 37,04%. Jest również drugim pod względem liczebności segmentem, obejmującym 1 848 klientów (39,62% bazy). Średnia wartość sprzedaży netto na klienta wynosi 7 296,68 PLN.
+* **Medium Value:** Segment generuje największą część sprzedaży netto – 37,04%. Jest również drugim pod względem liczebności segmentem, obejmującym 1 848 klientów (39,62% bazy). Średnia wartość sprzedaży netto na klienta wynosi 7 296,68 PLN.
 
-**Strategic:** To najmniejszy segment pod względem liczby klientów – zaledwie 149 osób (3,19% bazy), a jednocześnie drugi największy pod względem udziału w sprzedaży, generujący 30,38% całkowitej wartości sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 74 234,35 PLN, co jest zdecydowanie najwyższym wynikiem spośród wszystkich segmentów. Wartość ta jest ponad dziesięciokrotnie wyższa niż w segmencie Medium Value.
+* **Strategic:** To najmniejszy segment pod względem liczby klientów – zaledwie 149 osób (3,19% bazy), a jednocześnie drugi największy pod względem udziału w sprzedaży, generujący 30,38% całkowitej wartości sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 74 234,35 PLN, co jest zdecydowanie najwyższym wynikiem spośród wszystkich segmentów. Wartość ta jest ponad dziesięciokrotnie wyższa niż w segmencie Medium Value.
 
-**Low Value:** Najliczniejszy segment, obejmujący 2 353 klientów (50,45% bazy), odpowiada jedynie za 17,63% sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 2 726,94 PLN – najmniej spośród wszystkich segmentów. Pokazuje to wyraźną dysproporcję pomiędzy liczebnością tej grupy a jej wkładem w wyniki sprzedażowe.
+* **Low Value:** Najliczniejszy segment, obejmujący 2 353 klientów (50,45% bazy), odpowiada jedynie za 17,63% sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 2 726,94 PLN – najmniej spośród wszystkich segmentów. Pokazuje to wyraźną dysproporcję pomiędzy liczebnością tej grupy a jej wkładem w wyniki sprzedażowe.
 
-**High Value:** Segment obejmuje 314 klientów (6,73% bazy) i generuje 14,95% sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 17 328,21 PLN, czyli ponad dwukrotnie więcej niż w segmencie Medium Value.
+* **High Value:** Segment obejmuje 314 klientów (6,73% bazy) i generuje 14,95% sprzedaży netto. Średnia wartość sprzedaży netto na klienta wynosi 17 328,21 PLN, czyli ponad dwukrotnie więcej niż w segmencie Medium Value.
 
-**Zróżnicowanie wartości klientów:** Zakresy wartości sprzedaży netto na klienta w poszczególnych segmentach nie nakładają się na siebie. Najwyższa wartość w segmencie Low Value wynosi 4 798 PLN, podczas gdy najniższa w Medium Value to 4 800 PLN. Podobnie wyraźne granice występują pomiędzy pozostałymi segmentami.
+* **Zróżnicowanie wartości klientów:** Zakresy wartości sprzedaży netto na klienta w poszczególnych segmentach nie nakładają się na siebie. Najwyższa wartość w segmencie Low Value wynosi 4 798 PLN, podczas gdy najniższa w Medium Value to 4 800 PLN. Podobnie wyraźne granice występują pomiędzy pozostałymi segmentami.
 
 ## Insight biznesowy
 
