@@ -13,13 +13,13 @@ Celem analizy było sprawdzenie zależności pomiędzy wysokością rabatów ofe
 
 ## Wnioski biznesowe
 
-**Niskie rabaty:** Grupa Low Discount osiągnęła najwyższy wskaźnik konwersji wynoszący 69,66%. Wynik ten był wyższy o 1,56 punktu procentowego w porównaniu z grupą klientów, którym nie zaoferowano rabatu (68,10%). Może to wskazywać, że niewielka zachęta cenowa wiąże się z nieznacznie wyższą skutecznością odnowień.
+* **Niskie rabaty:** Grupa Low Discount osiągnęła najwyższy wskaźnik konwersji wynoszący 69,66%. Wynik ten był wyższy o 1,56 punktu procentowego w porównaniu z grupą klientów, którym nie zaoferowano rabatu (68,10%). Może to wskazywać, że niewielka zachęta cenowa wiąże się z nieznacznie wyższą skutecznością odnowień.
 
-**Wysokie rabaty:** Grupa High Discount osiągnęła najniższy wskaźnik konwersji spośród wszystkich analizowanych grup – 64,58%. Wynik był niższy o 5,08 punktu procentowego w porównaniu z grupą Low Discount. Pokazuje to, że wyższe rabaty nie wiązały się w analizowanym okresie z wyższą skutecznością odnowień.
+* **Wysokie rabaty:** Grupa High Discount osiągnęła najniższy wskaźnik konwersji spośród wszystkich analizowanych grup – 64,58%. Wynik był niższy o 5,08 punktu procentowego w porównaniu z grupą Low Discount. Pokazuje to, że wyższe rabaty nie wiązały się w analizowanym okresie z wyższą skutecznością odnowień.
 
-**Liczebność grup rabatowych:** Grupa Low Discount obejmowała 3 925 szans na odnowienie, czyli około 59,5% wszystkich analizowanych przypadków. Była to zdecydowanie najliczniejsza grupa. Dla porównania grupa High Discount obejmowała 367 przypadków, co stanowi około 5,6% wszystkich obserwacji.
+* **Liczebność grup rabatowych:** Grupa Low Discount obejmowała 3 925 szans na odnowienie, czyli około 59,5% wszystkich analizowanych przypadków. Była to zdecydowanie najliczniejsza grupa. Dla porównania grupa High Discount obejmowała 367 przypadków, co stanowi około 5,6% wszystkich obserwacji.
 
-**Zmiany w czasie:** W grupie High Discount wskaźnik konwersji wzrósł z 59,21% w 2022 roku do 66,45% w 2024 roku. Pomimo poprawy wyniku w kolejnych latach grupa ta nadal osiągała niższą konwersję niż grupa Low Discount.
+* **Zmiany w czasie:** W grupie High Discount wskaźnik konwersji wzrósł z 59,21% w 2022 roku do 66,45% w 2024 roku. Pomimo poprawy wyniku w kolejnych latach grupa ta nadal osiągała niższą konwersję niż grupa Low Discount.
 
 ## Insight biznesowy
 
