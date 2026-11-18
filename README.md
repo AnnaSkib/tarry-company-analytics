@@ -4,8 +4,11 @@
 
 
 Tarry Company Analytics is an end-to-end Business Intelligence project designed and developed entirely from scratch to simulate the analytical environment of a subscription-based accommodation marketplace.
+
 Unlike many portfolio projects based on public datasets, this project uses a custom-designed business model and a synthetic dataset created specifically for analytical and reporting purposes. 
+
 The business requirements, database schema, KPI framework, analytical workflows and reporting layer were independently designed to simulate a realistic Business Intelligence environment.
+
 The project architecture and reporting requirements were inspired by real-world sales, customer management and performance tracking processes encountered in commercial business environments.
   
 The goal was not only to analyze data, but also to design the entire analytical ecosystem from the ground up.
