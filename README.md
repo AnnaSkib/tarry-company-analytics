@@ -1,5 +1,6 @@
 # Tarry Company Analytics
-🌐 **Language:** **English** | [Polski](./README_PL.md)
+🌐 **Language:** <img src="https://github.com" width="18"> **English** | <img src="https://github.com" width="18"> [Polski](./README_PL.md)
+
 
 ---
 
