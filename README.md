@@ -38,7 +38,7 @@ Designed a relational SQL Server database with interconnected fact and dimension
 
 Developed reusable SQL views and analytical queries using T-SQL, multi-table JOINs, Common Table Expressions (CTEs), window functions, aggregations and business-oriented logic.
 
-**5. Data Transformation & Excel Analysis**
+**5. Excel Analysis**
 
 Used Power Query, Power Pivot and PivotTables for data preparation, transformation, data modeling and ad hoc business analysis.
 
