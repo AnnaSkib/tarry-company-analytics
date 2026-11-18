@@ -43,6 +43,20 @@ Developed analytical data models and DAX measures to support KPI calculations an
 
 Designed interactive Power BI dashboards and reports to monitor business performance and translate analytical findings into actionable business insights.
 
+## Data Model & Architecture
+
+The analytical data model is designed using a **Galaxy Schema (Fact Constellation)** approach, supporting multi-process analysis across sales, budgeting, subscriptions, and customer renewals.
+
+
+
+### Key Modeling Highlights:
+
+* **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` capture core business transactions and performance metrics at different granularities.
+  
+* **Conformed Dimensions:** Shared dimension tables (`DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, `DimPropertyType`) enable consistent cross-process filtering and slicing.
+  
+* **Role-Playing & Inactive Relationships:** Inactive relationships (dashed lines) are intentionally implemented to prevent ambiguous filter paths and are dynamically activated in DAX measures (e.g., via `USERELATIONSHIP` for multiple date perspectives).
+
 ## Project Structure
 
 - [SQL](./SQL/) – Database design, reporting views and business-oriented analytical queries.
