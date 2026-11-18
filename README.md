@@ -47,9 +47,10 @@ Designed interactive Power BI dashboards and reports to monitor business perform
 
 The analytical data model is designed using a **Galaxy Schema (Fact Constellation)** approach, supporting multi-process analysis across sales, budgeting, subscriptions, and customer renewals.
 
+<img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4db19fbd-25ff-44c1-a7fc-c6747c3fcf0d" />
 
 
-### Key Modeling Highlights:
+### Key Modeling Highlights
 
 * **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` capture core business transactions and performance metrics at different granularities.
   
@@ -63,7 +64,9 @@ The analytical data model is designed using a **Galaxy Schema (Fact Constellatio
 - [Excel](./Excel/) – Power Query, Power Pivot and Excel ad hoc business analysis.
 - [Power BI](./Power%20BI/) – Data modeling, DAX and interactive reporting.
 
-#### Project & Dataset Disclaimer.
+---
+
+#### Project & Dataset Disclaimer
 
 All business entities, organizational structures, database schemas and dataset records were independently designed and created specifically for this portfolio project.
 
