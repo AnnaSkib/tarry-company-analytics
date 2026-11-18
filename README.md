@@ -52,9 +52,9 @@ Designed interactive Power BI reports and dashboards to monitor key business met
 
 ## Project Structure
 
-- [SQL](./SQL/README.md) – Database design, reporting views and business-oriented analytical queries.
-- [Excel](./Excel/README.md) – Power Query, Power Pivot and ad hoc business analysis.
-- [Power BI](./PowerBI/README.md) – Data modeling, DAX and interactive reporting.
+- [SQL](./SQL/) – Database design, reporting views and business-oriented analytical queries.
+- [Excel](./Excel/) – Power Query, Power Pivot and Excel ad hoc business analysis.
+- [Power BI](./Power%20BI/) – Data modeling, DAX and interactive reporting.
 
 #### Project & Dataset Disclaimer.
 
