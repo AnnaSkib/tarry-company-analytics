@@ -1,4 +1,7 @@
 # Tarry Company Analytics
+🌐 **Language:** **English** | [Polski](./README_PL.md)
+
+---
 
 ## Project Overview
 
