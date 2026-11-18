@@ -24,31 +24,31 @@ The goal was not only to analyze data, but also to design the entire analytical 
 
 **1. End-to-End BI Development**
 
-Independently designed and developed an end-to-end Business Intelligence solution, covering the entire analytical lifecycle — from business requirements and database design to data transformation, analytical modeling and interactive reporting.
+Designed and developed an end-to-end Business Intelligence solution covering the analytical lifecycle, from business requirements and database design to reporting and business insights.
 
 **2. Custom Business Model & Synthetic Dataset**
 
-Created a custom business model and synthetic dataset representing an accommodation marketplace with multiple revenue streams, including subscription sales, customer retention and the sale of additional property positioning points.
+Created a custom accommodation marketplace business model and synthetic dataset representing multiple business processes, including subscription sales, customer retention and additional property positioning services.
 
 **3. Relational Database Design & Data Modeling**
 
-Designed and implemented a relational SQL Server database consisting of interconnected fact and dimension tables. Defined primary and foreign key constraints, established table relationships and developed a structured data model supporting multiple business processes and analytical scenarios.
+Designed a relational SQL Server database with interconnected fact and dimension tables, primary and foreign key constraints, and relationships supporting multiple business processes and analytical scenarios.
 
 **4. SQL Development & Reporting Layer**
 
-Developed a SQL reporting layer using reusable views and analytical queries. Applied T-SQL techniques, including multi-table JOINs, Common Table Expressions (CTEs), window functions, aggregations and conditional logic to transform raw data into business-ready datasets and support complex sales, customer and performance analyses.
+Developed reusable SQL views and analytical queries using T-SQL, multi-table JOINs, Common Table Expressions (CTEs), window functions, aggregations and business-oriented logic.
 
 **5. Data Transformation & Excel Analysis**
 
-Used Power Query for data preparation, transformation and integration, and Power Pivot to build a multi-table analytical model. Performed ad hoc business analysis using PivotTables to examine sales performance across different business dimensions.
+Used Power Query, Power Pivot and PivotTables for data preparation, transformation, data modeling and ad hoc business analysis.
 
 **6. Power BI Data Modeling & DAX**
 
-Developed an analytical data model in Power BI and implemented DAX measures to calculate business KPIs, analyze performance across multiple dimensions and support interactive data exploration.
+Developed analytical data models and DAX measures to support KPI calculations and multi-dimensional business analysis.
 
 **7. Business Intelligence Reporting & Visualization**
 
-Designed interactive Power BI reports and dashboards to monitor key business metrics, analyze sales performance across multiple revenue streams, evaluate team and sales representative results, and translate analytical findings into actionable business insights.
+Designed interactive Power BI dashboards and reports to monitor business performance and translate analytical findings into actionable business insights.
 
 ## Project Structure
 
