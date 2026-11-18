@@ -50,6 +50,11 @@ Developed an analytical data model in Power BI and implemented DAX measures to c
 
 Designed interactive Power BI reports and dashboards to monitor key business metrics, analyze sales performance across multiple revenue streams, evaluate team and sales representative results, and translate analytical findings into actionable business insights.
 
+## Project Structure
+
+- [SQL](./SQL/README.md) – Database design, reporting views and business-oriented analytical queries.
+- [Excel](./Excel/README.md) – Power Query, Power Pivot and ad hoc business analysis.
+- [Power BI](./PowerBI/README.md) – Data modeling, DAX and interactive reporting.
 
 #### Project & Dataset Disclaimer.
 
