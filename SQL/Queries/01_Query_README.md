@@ -1,5 +1,7 @@
 # Query 01_Revenue_Contribution_by_Customer_Segment
 
+🌐 **Language:** <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> **English** | <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> <a href="./README_PL.md">Polski</a>
+
 ## Analysis Objective
 
 The objective of this analysis was to determine the contribution of each customer segment to the company's total net sales and identify the groups with the greatest impact on sales performance. Additionally, the analysis aimed to compare the net sales value generated per customer across individual segments.
