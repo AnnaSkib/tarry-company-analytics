@@ -69,4 +69,4 @@ Na ich podstawie możliwe jest monitorowanie:
 - wyników sprzedażowych produktów,
 - polityki rabatowej handlowców.
 
-Widoki mogą być wykorzystywane bezpośrednio w zapytaniach SQL oraz jako źródło danych dla raportów Power BI.
+Widoki mogą być wykorzystywane bezpośrednio w zapytaniach ad-hoc w SQL, do weryfikacji spójności danych (data reconciliation) lub jako wstępnie zagregowane źródła danych dla narzędzi raportowych.
