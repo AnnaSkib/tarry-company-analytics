@@ -5,7 +5,7 @@
 ## Project Overview
 
 
-Tarry Company Analytics is an end-to-end Business Intelligence project designed and developed entirely from scratch to simulate the analytical environment of a subscription-based accommodation marketplace.
+Tarry Company Analytics is an end-to-end Business Intelligence project designed and developed entirely from scratch to simulate the analytical environment of an accommodation marketplace with multiple revenue streams.
 
 Unlike many portfolio projects based on public datasets, this project uses a custom-designed business model and a synthetic dataset created specifically for analytical and reporting purposes. 
 
@@ -35,7 +35,7 @@ Developed reusable SQL views and analytical queries using T-SQL, multi-table JOI
 
 **5. Excel Analysis**
 
-Used Power Query, Power Pivot and PivotTables for data preparation, transformation, data modeling and ad hoc business analysis.
+Used Power Query, Power Pivot and PivotTables for data preparation, analytical modeling and ad hoc business analysis.
 
 **6. Power BI Data Modeling & DAX**
 
@@ -47,18 +47,18 @@ Designed interactive Power BI dashboards and reports to monitor business perform
 
 ## Data Model & Architecture
 
-The analytical data model is designed using a **Galaxy Schema (Fact Constellation)** approach, supporting multi-process analysis across sales, budgeting, subscriptions, and customer renewals.
+The analytical data model follows a Galaxy Schema (Fact Constellation) approach, with multiple fact tables connected through shared dimensions to support integrated analysis across sales performance, customer activity, regional results, sales targets, subscriptions and renewal opportunities.
 
 <img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4db19fbd-25ff-44c1-a7fc-c6747c3fcf0d" />
 
 
 ### Key Modeling Highlights
 
-* **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` capture core business transactions and performance metrics at different granularities.
+* **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` capture different business processes and performance metrics at their respective levels of granularity.
   
-* **Conformed Dimensions:** Shared dimension tables (`DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, `DimPropertyType`) enable consistent cross-process filtering and slicing.
+* **Conformed Dimensions:** Shared dimension tables (DimCalendar, DimCustomer, DimSalesRep, DimProducts, DimTeams, DimRegion, DimPropertyType) enable consistent filtering and analysis across related business processes.
   
-* **Role-Playing & Inactive Relationships:** Inactive relationships (dashed lines) are intentionally implemented to prevent ambiguous filter paths and are dynamically activated in DAX measures (e.g., via `USERELATIONSHIP` for multiple date perspectives).
+* **Inactive Relationships:** An inactive relationship between DimProducts and DimTeams is retained to avoid competing filter paths. Team-level analysis can be performed through the relationship between DimSalesRep and DimTeams.
 
 ## Project Structure
 
