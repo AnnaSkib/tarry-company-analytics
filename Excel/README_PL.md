@@ -28,7 +28,8 @@ Model danych w Power Pivot obejmuje 11 tabel źródłowych z bazy SQL: 7 tabel w
 
 Relacje między tabelami oparto na kluczach zdefiniowanych w bazie danych. Ich poprawność zweryfikowano na podstawie metadanych bazy danych.
 
-![Excel Data Model](Excel_Data_Model.png)
+<img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4507a475-d647-4dbc-a7ae-41f681dae6e3" />
+
 
 ## 4. Calculated Column
 
