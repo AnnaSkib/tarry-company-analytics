@@ -29,7 +29,8 @@ The Power Pivot data model consists of 11 source tables from the SQL database: 7
 
 Relationships between tables are based on keys defined in the database. Their correctness was verified against the database metadata.
 
-![Excel Data Model](Excel_Data_Model.png)
+<img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/1710e2cd-fda0-4138-8aa5-c7ff962575af" />
+
 
 ## 4. Calculated Column
 
