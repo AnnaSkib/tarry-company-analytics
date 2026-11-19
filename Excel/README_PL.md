@@ -49,6 +49,8 @@ Na podstawie modelu danych przeprowadzono trzy analizy z wykorzystaniem tabel pr
 
 Analiza miesięcznej wartości sprzedaży netto w latach 2022–2024.
 
+![Monthly Sales Analysis](./Month_Sales_Pivot.png)
+
 **Key findings:**
 - Wartość sprzedaży netto rosła rok do roku we wszystkich analizowanych miesiącach.
 - Najwyższą miesięczną sprzedaż odnotowano w lipcu 2024 roku – około 1,59 mln PLN.
@@ -58,6 +60,8 @@ Analiza miesięcznej wartości sprzedaży netto w latach 2022–2024.
 
 Porównanie wartości sprzedaży netto pomiędzy regionami w latach 2022–2024.
 
+![Regional Sales Analysis](./Regions_Sales_Pivot.png)
+
 **Key findings:**
 - Sprzedaż netto wzrosła we wszystkich regionach w latach 2022–2024.
 - Najwyższą wartość sprzedaży w 2024 roku odnotowano w kategorii „Pozostałe” – około 3,98 mln PLN.
@@ -66,6 +70,8 @@ Porównanie wartości sprzedaży netto pomiędzy regionami w latach 2022–2024.
 ### Sales Rep Performance
 
 Analiza wyników sprzedażowych handlowców z uwzględnieniem przynależności do zespołów oraz porównania wyników w latach 2022–2024.
+
+![Sales Rep Performance](./SalesRep_Sales_Pivot.png)
 
 **Key findings:**
 - Najwyższą łączną wartość sprzedaży osiągnęła Natalia Zamojska – około 5,79 mln PLN.
