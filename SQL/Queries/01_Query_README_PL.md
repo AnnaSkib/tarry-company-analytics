@@ -1,5 +1,8 @@
 # Query 01_Revenue_Contribution_by_Customer_Segment
 
+🌐 **Język:** <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> **Polski** | <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> <a href="./01_Query_README.md">English</a>
+
+
 ## Cel analizy
 
 Celem analizy było określenie, jaki udział w całkowitej sprzedaży netto firmy generuje każdy segment klientów, a także zidentyfikowanie grup o największym znaczeniu dla wyników sprzedażowych. Dodatkowo analiza miała na celu porównanie wartości sprzedaży przypadającej na pojedynczego klienta w poszczególnych segmentach.
