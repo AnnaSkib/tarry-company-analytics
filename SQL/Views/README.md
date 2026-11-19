@@ -8,7 +8,7 @@ The views were created as an analytical and reporting layer. Their purpose is to
 - prepare data for business analysis
 - reduce query complexity
 - improve readability and reusability of SQL logic
-- establish a two-tier modular architecture (with vw_Sales_Detailed acting as the base layer for downstream KPI views)
+- establish a two-tier modular architecture (with `vw_Sales_Detailed` acting as the base layer for downstream KPI views)
 
 ## Views Overview
 
