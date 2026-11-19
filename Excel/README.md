@@ -50,6 +50,8 @@ Three analyses were conducted using PivotTables and charts based on the data mod
 
 Analysis of monthly net sales values from 2022 to 2024.
 
+![Monthly Sales Analysis](./Month_Sales_Pivot.png)
+
 **Key Findings:**
 - Net sales increased year over year across all analyzed months.
 - The highest monthly net sales were recorded in July 2024, reaching approximately PLN 1.59 million.
@@ -59,6 +61,8 @@ Analysis of monthly net sales values from 2022 to 2024.
 
 Comparison of net sales across regions from 2022 to 2024.
 
+![Regional Sales Analysis](./Regions_Sales_Pivot.png)
+
 **Key Findings:**
 - Net sales increased across all regions between 2022 and 2024.
 - The highest sales value in 2024 was recorded in the "Other" category, reaching approximately PLN 3.98 million.
@@ -67,6 +71,8 @@ Comparison of net sales across regions from 2022 to 2024.
 ### Sales Rep Performance
 
 Analysis of sales representatives' performance, taking team membership into account and comparing results across 2022–2024.
+
+![Sales Rep Performance](./SalesRep_Sales_Pivot.png)
 
 **Key Findings:**
 - Natalia Zamojska achieved the highest cumulative sales value, approximately PLN 5.79 million.
