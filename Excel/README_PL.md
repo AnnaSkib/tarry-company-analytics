@@ -1,13 +1,13 @@
 # Excel Analysis – TarryCompany
 🌐 **Język:** <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> **Polski** | <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> <a href="./README.md">English</a>
 
-## 1. Overview
+## Overview
 
 Moduł Excel stanowi część projektu TarryCompany Analytics i koncentruje się na przygotowaniu danych, analizach ad hoc oraz identyfikowaniu trendów i zależności biznesowych.
 
 Wykorzystano Power Query, Power Pivot i tabele przestawne do pracy z wielotabelowym modelem danych, analizy wyników sprzedażowych oraz formułowania wniosków biznesowych.
 
-## 2. Tools & Data Preparation
+## Tools & Data Preparation
 
 W procesie przygotowania i analizy danych wykorzystano następujące narzędzia:
 
@@ -22,7 +22,7 @@ W Power Query przygotowano dodatkowe zapytania wspierające analizy sprzedaży i
 - **Sales_Monthly** – przygotowanie danych sprzedażowych za lata 2022–2024 oraz agregacja według handlowca, roku i miesiąca. Utworzono trzy miary agregujące: `TotalSales`, `TransactionsCount` i `TotalQuantity`.
 - **Sales_Target_Analysis** – połączenie danych z `FactTargets` i `Sales_Monthly` za pomocą operacji Left Outer Join, z wykorzystaniem identyfikatora handlowca, roku i miesiąca. Dopasowanie objęło wszystkie 540 wierszy tabeli `FactTargets`.
 
-## 3. Data Model
+## Data Model
 
 Model danych w Power Pivot obejmuje 11 tabel źródłowych z bazy SQL: 7 tabel wymiarów i 4 tabele faktów.
 
@@ -31,7 +31,7 @@ Relacje między tabelami oparto na kluczach zdefiniowanych w bazie danych. Ich p
 <img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4507a475-d647-4dbc-a7ae-41f681dae6e3" />
 
 
-## 4. Calculated Column
+## Calculated Column
 
 W tabeli `FactSales` utworzono kolumnę obliczeniową `NetSales`, wykorzystując odwołania strukturalne Excela:
 
@@ -41,7 +41,7 @@ W tabeli `FactSales` utworzono kolumnę obliczeniową `NetSales`, wykorzystując
 
 Kolumna oblicza wartość sprzedaży netto z uwzględnieniem ilości, ceny jednostkowej i rabatu.
 
-## 5. Business Analyses
+## Business Analyses
 
 Na podstawie modelu danych przeprowadzono trzy analizy z wykorzystaniem tabel przestawnych i wykresów.
 
@@ -78,7 +78,7 @@ Analiza wyników sprzedażowych handlowców z uwzględnieniem przynależności d
 - Zespół Add-on Sales osiągał wyższe wartości sprzedaży niż pozostałe zespoły.
 - Większość handlowców osiągnęła wyższą wartość sprzedaży w 2024 roku niż w 2022 roku.
 
-## 6. Scope of the Excel Stage
+## Scope of the Excel Stage
 
 Moduł Excel obejmuje przygotowanie danych w Power Query, budowę modelu danych w Power Pivot, obliczenia oraz analizy biznesowe z wykorzystaniem tabel przestawnych i wykresów.
 
