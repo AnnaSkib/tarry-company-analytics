@@ -1,4 +1,5 @@
 # Views
+
 🌐 **Język:** <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> **Polski** | <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> <a href="./README.md">English</a>
 
 
@@ -29,8 +30,6 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 | 9 | `vw_Sales_Discount_Performance` | Rabaty |
 
 
-
-
 ##  Opis widoków
 
 - **vw_Sales_Detailed:** Szczegółowy widok transakcyjny wzbogacony o informacje o produktach i zespołach sprzedażowych oraz obliczenia wartości sprzedaży.
@@ -43,7 +42,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_Target_Performance:** Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca porównanie rzeczywistej sprzedaży z założonym celem, odchylenie od targetu oraz procent jego realizacji.
 
-- **vw_Customer_Performance:** Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu oraz segmentację klientów według wartości wygenerowanej sprzedaży netto
+- **vw_Customer_Performance:** Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu oraz segmentację klientów według wartości wygenerowanej sprzedaży netto.
 
 - **vw_Product_Performance:** Miesięczna analiza sprzedaży według produktów, obejmująca przychody brutto i netto, liczbę transakcji oraz średnią wartość transakcji.
 
