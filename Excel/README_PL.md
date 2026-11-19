@@ -2,23 +2,30 @@
 
 ## 1. Overview
 
-Etap Excel stanowi część projektu analitycznego TarryCompany i koncentruje się na analizach ad hoc oraz identyfikowaniu zależności i trendów biznesowych.
+Moduł Excel stanowi część projektu TarryCompany Analytics i koncentruje się na przygotowaniu danych, analizach ad hoc oraz identyfikowaniu trendów i zależności biznesowych.
 
-Wykorzystano funkcjonalności Power Query, Power Pivot i tabel przestawnych do pracy z wielotabelowym modelem danych oraz analizy wyników sprzedażowych.
+Wykorzystano Power Query, Power Pivot i tabele przestawne do pracy z wielotabelowym modelem danych, analizy wyników sprzedażowych oraz formułowania wniosków biznesowych.
 
-## 2. Tools & Technologies
+## 2. Tools & Data Preparation
 
-- **Power Query** – importowanie, czyszczenie i transformacja danych.
-- **Power Pivot** – budowa modelu danych i definiowanie relacji między tabelami.
-- **PivotTables** – analiza danych pochodzących z wielu tabel.
+W procesie przygotowania i analizy danych wykorzystano następujące narzędzia:
 
-Szczegóły procesu przygotowania danych w Power Query opisano w osobnym [README](ścieżka-do-README-Power-Query).
+- **Power Query** – importowanie danych z 11 tabel źródłowych, kontrola i zmiana typów danych oraz transformacje niezbędne do dalszej analizy.
+- **Power Pivot** – budowa wielotabelowego modelu danych i definiowanie relacji między tabelami.
+- **PivotTables** – analiza danych pochodzących z modelu danych oraz tworzenie zestawień i wizualizacji.
+
+### Power Query Transformations
+
+W Power Query przygotowano dodatkowe zapytania wspierające analizy sprzedaży i realizacji targetów:
+
+- **Sales_Monthly** – przygotowanie danych sprzedażowych za lata 2022–2024 oraz agregacja według handlowca, roku i miesiąca. Utworzono trzy miary agregujące: `TotalSales`, `TransactionsCount` i `TotalQuantity`.
+- **Sales_Target_Analysis** – połączenie danych z `FactTargets` i `Sales_Monthly` za pomocą operacji Left Outer Join, z wykorzystaniem identyfikatora handlowca, roku i miesiąca. Dopasowanie objęło wszystkie 540 wierszy tabeli `FactTargets`.
 
 ## 3. Data Model
 
-Model danych obejmuje 11 tabel źródłowych połączonych relacjami opartymi na kluczach obcych z bazy SQL.
+Model danych w Power Pivot obejmuje 11 tabel źródłowych z bazy SQL: 7 tabel wymiarów i 4 tabele faktów.
 
-Poprawność relacji zweryfikowano na podstawie metadanych bazy danych.
+Relacje między tabelami oparto na kluczach zdefiniowanych w bazie danych. Ich poprawność zweryfikowano na podstawie metadanych bazy danych.
 
 ![Excel Data Model](Excel_Data_Model.png)
 
@@ -34,18 +41,37 @@ Kolumna oblicza wartość sprzedaży netto z uwzględnieniem ilości, ceny jedno
 
 ## 5. Business Analyses
 
-Wykorzystując tabele przestawne i model danych, przeprowadzono następujące analizy:
+Na podstawie modelu danych przeprowadzono trzy analizy z wykorzystaniem tabel przestawnych i wykresów.
 
 ### Monthly Sales
-Analiza miesięcznej dynamiki sprzedaży netto w latach 2022–2024.
+
+Analiza miesięcznej wartości sprzedaży netto w latach 2022–2024.
+
+**Key findings:**
+- Wartość sprzedaży netto rosła rok do roku we wszystkich analizowanych miesiącach.
+- Najwyższą miesięczną sprzedaż odnotowano w lipcu 2024 roku – około 1,59 mln PLN.
+- W każdym z analizowanych lat widoczny był podobny sezonowy wzorzec zmian sprzedaży.
 
 ### Regional Sales
-Porównanie wartości sprzedaży netto pomiędzy regionami w poszczególnych latach.
+
+Porównanie wartości sprzedaży netto pomiędzy regionami w latach 2022–2024.
+
+**Key findings:**
+- Sprzedaż netto wzrosła we wszystkich regionach w latach 2022–2024.
+- Najwyższą wartość sprzedaży w 2024 roku odnotowano w kategorii „Pozostałe” – około 3,98 mln PLN.
+- Województwo opolskie osiągnęło najniższą wartość sprzedaży w całym analizowanym okresie.
 
 ### Sales Rep Performance
-Analiza wyników sprzedażowych handlowców z uwzględnieniem przynależności do zespołów oraz porównania rok do roku.
 
+Analiza wyników sprzedażowych handlowców z uwzględnieniem przynależności do zespołów oraz porównania wyników w latach 2022–2024.
+
+**Key findings:**
+- Najwyższą łączną wartość sprzedaży osiągnęła Natalia Zamojska – około 5,79 mln PLN.
+- Zespół Add-on Sales osiągał wyższe wartości sprzedaży niż pozostałe zespoły.
+- Większość handlowców osiągnęła wyższą wartość sprzedaży w 2024 roku niż w 2022 roku.
 
 ## 6. Scope of the Excel Stage
 
-Excel stanowi pośredni etap projektu, koncentrujący się na analizach ad hoc i eksploracji danych z wykorzystaniem modelu danych oraz tabel przestawnych. Przygotowane analizy stanowią podstawę do dalszego raportowania i wizualizacji w Power BI, z wykorzystaniem obliczeń DAX i interaktywnych raportów.
+Moduł Excel obejmuje przygotowanie danych w Power Query, budowę modelu danych w Power Pivot, obliczenia oraz analizy biznesowe z wykorzystaniem tabel przestawnych i wykresów.
+
+Jego celem było przeprowadzenie analiz ad hoc i eksploracja danych oraz przygotowanie podstaw do dalszego raportowania i wizualizacji w Power BI z wykorzystaniem miar DAX.
