@@ -2,13 +2,13 @@
 🌐 **Language:** <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> **English** | <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> <a href="./README_PL.md">Polski</a>
 
 
-## 1. Overview
+## Overview
 
 The Excel module is part of the TarryCompany Analytics project and focuses on data preparation, ad hoc analysis, and identifying business trends and patterns.
 
 Power Query, Power Pivot, and PivotTables were used to work with a multi-table data model, analyze sales performance, and derive business insights.
 
-## 2. Tools & Data Preparation
+## Tools & Data Preparation
 
 The following tools were used for data preparation and analysis:
 
@@ -23,7 +23,7 @@ Additional queries were created in Power Query to support sales and target achie
 - **Sales_Monthly** – preparing sales data for 2022–2024 and aggregating it by sales representative, year, and month. Three aggregated values were calculated: `TotalSales`, `TransactionsCount`, and `TotalQuantity`.
 - **Sales_Target_Analysis** – merging data from `FactTargets` and `Sales_Monthly` using a Left Outer Join based on sales representative ID, year, and month. All 540 rows from the `FactTargets` table were successfully matched.
 
-## 3. Data Model
+## Data Model
 
 The Power Pivot data model consists of 11 source tables from the SQL database: 7 dimension tables and 4 fact tables.
 
@@ -32,7 +32,7 @@ Relationships between tables are based on keys defined in the database. Their co
 <img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/1710e2cd-fda0-4138-8aa5-c7ff962575af" />
 
 
-## 4. Calculated Column
+## Calculated Column
 
 A calculated column named `NetSales` was created in the `FactSales` table using Excel structured references:
 
@@ -42,7 +42,7 @@ A calculated column named `NetSales` was created in the `FactSales` table using 
 
 The column calculates net sales based on quantity, unit price, and discount.
 
-## 5. Business Analyses
+## Business Analyses
 
 Three analyses were conducted using PivotTables and charts based on the data model.
 
@@ -79,7 +79,7 @@ Analysis of sales representatives' performance, taking team membership into acco
 - The Add-on Sales team generated higher sales values than the other teams.
 - Most sales representatives recorded higher sales in 2024 than in 2022.
 
-## 6. Scope of the Excel Stage
+## Scope of the Excel Stage
 
 The Excel module covers data preparation in Power Query, data modeling in Power Pivot, calculations, and business analysis using PivotTables and charts.
 
