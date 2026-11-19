@@ -10,7 +10,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 - przygotowanie danych do analizy biznesowej
 - ograniczenie złożoności zapytań
 - zwiększenie czytelności i możliwości ponownego wykorzystania logiki SQL
-
+- stworzenie dwuwarstwowej architektury modularnej (w której widok vw_Sales_Detailed pełni rolę warstwy bazowej dla pozostałych widoków KPI)
 
 
 
