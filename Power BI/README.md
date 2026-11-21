@@ -11,4 +11,5 @@
 	• Utworzenie dedykowanej tabeli na miary (_Measures).
 	• Dodanie kalkulowanej kolumny MonthName_EN w DimCalendar (z sortowaniem po MonthNumber) w celu standaryzacji języka raportu i uniknięcia problemów z kodowaniem znaków.
 	• Lokalny filtr na wykresie trendu wykluczający techniczny rok 2021 (który zostaje w modelu wyłącznie jako baza do obliczeń konwersji odnowień w 2022 r.).
-• Pierwsze miary DAX (Strona Sales Overview): Net Sales, Gross Sales, Total Transactions 
+## Pierwsze miary DAX (Strona Sales Overview): Net Sales, Gross Sales, Total Transactions, AVG Transaction Value, AVG Discount 
+
