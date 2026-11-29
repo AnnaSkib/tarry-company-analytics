@@ -37,6 +37,9 @@ The model also includes inactive relationships for alternative date-based analys
 
 An active one-to-one bidirectional relationship also connects FactRenewalOpportunities and FactSubscription through SubscriptionID.
 
+## 3. Data Scope & Reporting Period
+
+
 ## Zaznaczyć że 2021 rok nie podlega wszystkim+ analizom ponieważ był stworzony tylko po to by obliczyć konwersję przedłużeń abonamentów z roku 2022. 
 ---
 ### • Źródło danych: Bezpośrednie połączenie z bazą MS SQL Server (import surowych tabel Fact... i Dim..., bez widoków, aby zbudować niezależną warstwę semantyczną).
