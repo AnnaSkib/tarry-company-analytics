@@ -6,3 +6,5 @@
 Raport Power BI stanowi główną warstwę Business Intelligence projektu Tarry Company Analytics. Integruje dane z różnych obszarów działalności firmy w interaktywnym środowisku raportowym, umożliwiając kompleksową analizę wyników sprzedaży, realizacji celów przychodowych, operacyjnych wskaźników KPI oraz aktywności klientów.
 
 Raport został zaprojektowany z myślą o wspieraniu podejmowania decyzji w oparciu o dane. Zapewnia skonsolidowany obraz wyników biznesowych, pozwalając monitorować rezultaty, oceniać realizację celów, identyfikować trendy oraz analizować kluczowe wskaźniki w podziale na zespoły, regiony i okresy.
+
+## 2. Model danych
