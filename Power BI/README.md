@@ -3,9 +3,14 @@
 
 ## 1. Overview
 
-The Power BI report serves as the main business intelligence layer of the Tarry Company Analytics project. It brings together data from multiple business areas into an interactive reporting environment, enabling a comprehensive analysis of sales performance, revenue targets, operational KPIs, and customer activity.
+The Power BI report serves as the central business intelligence layer of the Tarry Company Analytics project. It brings together data from multiple business areas into an interactive reporting environment, enabling a comprehensive analysis of sales performance, revenue targets, operational KPIs, and customer activity.
 
 The report is designed to support data-driven decision-making by providing a consolidated view of business performance, allowing users to monitor results, evaluate target achievement, identify trends, and explore key business metrics across different teams, regions, and time periods.
+
+
+
+
+
 ## Zaznaczyć że 2021 rok nie podlega wszystkim+ analizom ponieważ był stworzony tylko po to by obliczyć konwersję przedłużeń abonamentów z roku 2022. 
 ---
 ### • Źródło danych: Bezpośrednie połączenie z bazą MS SQL Server (import surowych tabel Fact... i Dim..., bez widoków, aby zbudować niezależną warstwę semantyczną).
