@@ -12,7 +12,7 @@ The report is designed to support data-driven decision-making by providing a con
 
 The Power BI data model follows a Galaxy Schema (Fact Constellation) architecture, consisting of 4 fact tables and 7 dimension tables.
 
-The fact tables represent different business processes, including sales transactions, subscription activity, renewal opportunities, and business targets. Shared dimension tables provide common analytical perspectives, enabling data analysis across multiple business areas, including time, customers, products, sales representatives, teams, regions, and property types.
+The fact tables represent different business processes, including sales transactions, subscription activity, renewal opportunities, and business targets. Dimension tables provide analytical perspectives for examining these processes across different business areas, including time, customers, products, sales representatives, teams, regions, and property types.
 
 
 ### 2.2 Model Diagram
