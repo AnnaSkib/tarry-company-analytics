@@ -7,6 +7,20 @@ The Power BI report serves as the central business intelligence layer of the Tar
 
 The report is designed to support data-driven decision-making by providing a consolidated view of business performance, allowing users to monitor results, evaluate target achievement, identify trends, and explore key business metrics across different teams, regions, and time periods.
 
+## 2. Data Model
+### 2.1 Model Architecture
+### 2.1 Model Architecture
+
+The Power BI data model follows a Galaxy Schema (Fact Constellation) architecture, consisting of 4 fact tables and 7 dimension tables.
+
+The fact tables represent different business processes, including sales transactions, subscription activity, renewal opportunities, and business targets. Shared dimension tables provide common analytical perspectives, enabling data analysis across multiple business areas, including time, customers, products, sales representatives, teams, regions, and property types.
+
+
+### 2.2 Model Diagram
+
+The Power BI data model consists of 11 tables connected through relationships between fact and dimension tables.
+
+<img width="1321" height="717" alt="01_powerbi_data_model" src="https://github.com/user-attachments/assets/9aab99b4-8bff-4ad8-8650-799c4d6f11af" />
 
 
 
