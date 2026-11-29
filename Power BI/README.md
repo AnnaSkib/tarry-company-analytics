@@ -9,7 +9,6 @@ The report is designed to support data-driven decision-making by providing a con
 
 ## 2. Data Model
 ### 2.1 Model Architecture
-### 2.1 Model Architecture
 
 The Power BI data model follows a Galaxy Schema (Fact Constellation) architecture, consisting of 4 fact tables and 7 dimension tables.
 
