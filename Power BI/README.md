@@ -21,8 +21,21 @@ The diagram illustrates the relationships between the fact and dimension tables 
 
 <img width="1321" height="717" alt="01_powerbi_data_model" src="https://github.com/user-attachments/assets/9aab99b4-8bff-4ad8-8650-799c4d6f11af" />
 
+### 2.3 Relationships
 
+The data model uses relationships between fact and dimension tables to enable consistent filtering and analysis across different business areas.
 
+Most relationships follow a one-to-many (1:*) cardinality, with single-direction cross-filtering from dimension tables to fact tables. This approach provides a controlled filter flow throughout the model.
+
+The model also includes inactive relationships for alternative date-based analysis and specific business scenarios:
+
+**DueDate – FactRenewalOpportunities:** An inactive relationship with DimCalendar, activated in DAX using USERELATIONSHIP to analyze renewal opportunities by their due dates.
+
+**EndDate – FactSubscription:** An inactive relationship with DimCalendar, allowing subscription analysis based on end dates when explicitly activated.
+
+**DimProducts – DimTeams:** An inactive one-to-one relationship with bidirectional filtering, retained to avoid competing filter paths in the model.
+
+An active one-to-one bidirectional relationship also connects FactRenewalOpportunities and FactSubscription through SubscriptionID.
 
 ## Zaznaczyć że 2021 rok nie podlega wszystkim+ analizom ponieważ był stworzony tylko po to by obliczyć konwersję przedłużeń abonamentów z roku 2022. 
 ---
