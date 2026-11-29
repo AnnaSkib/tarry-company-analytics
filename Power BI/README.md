@@ -17,7 +17,7 @@ The fact tables represent different business processes, including sales transact
 
 ### 2.2 Model Diagram
 
-The Power BI data model consists of 11 tables connected through relationships between fact and dimension tables.
+The diagram illustrates the relationships between the fact and dimension tables within the Power BI data model.
 
 <img width="1321" height="717" alt="01_powerbi_data_model" src="https://github.com/user-attachments/assets/9aab99b4-8bff-4ad8-8650-799c4d6f11af" />
 
