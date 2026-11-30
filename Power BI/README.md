@@ -110,9 +110,18 @@ Interactive visualizations enable users to compare revenue and customer distribu
 
 ## 5. Key Business Findings
 
+### Regional Sales Seasonality
+Sales performance revealed distinct seasonal patterns across regions, particularly between coastal and inland markets.
 
+In 2024, monthly Net Sales in Zachodniopomorskie declined by approximately 66% between July and October, while Pomorskie recorded a decline of approximately 74% between June and October. In contrast, regions such as Małopolskie showed a stronger recovery towards the end of the year.
 
-5. Data Scope & Reporting Period
+These differences highlight the importance of region-specific sales and marketing strategies, particularly when planning activities outside peak tourist seasons.
+
+### Seasonal Patterns in Transaction Volume
+
+Transaction volume followed a consistent seasonal pattern across all three years, increasing towards a July peak before declining significantly in the following months. Between July and October, transaction volume fell by 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024. This recurring pattern highlights the strong seasonality of customer booking activity, with a subsequent recovery towards the end of the year.
+
+## 6. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
 
 Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
