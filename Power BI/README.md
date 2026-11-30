@@ -91,6 +91,13 @@ Interactive visualizations allow users to assess target achievement across sales
 
 <img width="1630" height="733" alt="Revenue_Targets" src="https://github.com/user-attachments/assets/688972ce-fe9e-4790-97f6-d1a8277b9b8c" />
 
+### 4.3 KPI Targets
+
+Focuses on monitoring operational performance against transaction and conversion targets. The page compares actual transaction volumes with planned targets and evaluates subscription renewal conversion against its target.
+
+Interactive visualizations enable users to track monthly performance, analyze conversion gaps, and assess target realization across teams and individual sales representatives, with filtering by team, year, month, and sales representative.
+
+<img width="1617" height="728" alt="KPI_Targets" src="https://github.com/user-attachments/assets/cc6d9913-6d60-488d-93d8-3c1860e66b0b" />
 
 
 ## 5. Data Scope & Reporting Period
