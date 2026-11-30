@@ -37,14 +37,57 @@ The model also includes inactive relationships for alternative date-based analys
 
 An active one-to-one bidirectional relationship also connects FactRenewalOpportunities and FactSubscription through SubscriptionID.
 
-## 3. Data Scope & Reporting Period
+## 3. DAX Measures
+
+### 3.1 Measures Overview
+
+The Power BI report includes 20 DAX measures designed to support analysis across sales performance, customer activity, business targets, and subscription renewals.
+
+The measures are organized into the following analytical areas:
+
+| Analytical Area | Measures |
+|---|---|
+| **Sales Analysis** | Gross Sales, Net Sales, Total Discount, Avg Discount % |
+| **Customer Analysis** | Active Customers, Avg Revenue per Customer, Avg Transaction Value, Avg Transactions per Customer |
+| **Sales Trends** | Sales MoM %, Sales YoY % |
+| **Sales Targets** | Sales Target, Target Variance, Target Realization % |
+| **Transaction Performance** | Total Transactions, Transactions Target, Transactions Realization |
+| **Conversion & Retention** | Conversion Target %, Conversion Realization %, Conversion Gap (p.p.), Secondary Target Realization % |
+
+These measures enable consistent performance monitoring, target evaluation, time-based comparisons, and team-level analysis.
+
+### 3.2 DAX Techniques
+
+The DAX measures combine basic aggregations, iterator functions, filter context modifications, and conditional logic to support business-specific calculations.
+
+The following techniques are used throughout the report:
+
+| Technique | Functions | Application |
+|---|---|---|
+| **Aggregations and Iterators** | `SUM`, `AVERAGE`, `COUNTROWS`, `DISTINCTCOUNT`, `SUMX` | Calculating sales values, transaction volumes, customer counts, and target values. `SUMX` is used for row-level revenue calculations, taking quantity, unit price, and discounts into account. |
+| **Filter Context Modification** | `CALCULATE`, `KEEPFILTERS` | Applying business-specific filters to calculations while retaining existing report filters, including team-specific transaction and renewal analyses. |
+| **Time Intelligence** | `SAMEPERIODLASTYEAR`, `DATEADD` | Comparing sales performance with the previous year and previous month. |
+| **Relationship Management** | `USERELATIONSHIP` | Activating an inactive relationship between the calendar table and renewal opportunity due dates to analyze renewal conversion by due date. |
+| **Variables and Reusable Expressions** | `VAR`, `RETURN` | Storing intermediate calculation results and separating calculation steps, particularly in time-based comparisons, renewal conversion, and target realization logic. |
+| **Conditional Logic** | `SWITCH`, `TRUE`, `IF`, `ISBLANK`, `NOT` | Implementing conditional calculations, selecting the appropriate secondary target realization metric, and handling missing values. |
+| **Safe Division** | `DIVIDE` | Calculating ratios, averages, and percentages while preventing division-by-zero errors. |
+
+In addition, several measures build on previously defined measures, allowing calculation logic to be reused across different business metrics. This approach helps maintain consistency and makes the model easier to maintain.
+
+
+
+
+
+
+
+## 4. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
 
 Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
 
 
 
-## Zaznaczyć że 2021 rok nie podlega wszystkim+ analizom ponieważ był stworzony tylko po to by obliczyć konwersję przedłużeń abonamentów z roku 2022. 
+
 ---
 ### • Źródło danych: Bezpośrednie połączenie z bazą MS SQL Server (import surowych tabel Fact... i Dim..., bez widoków, aby zbudować niezależną warstwę semantyczną).
 
