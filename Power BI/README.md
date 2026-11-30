@@ -75,6 +75,9 @@ The following techniques are used throughout the report:
 In addition, several measures build on previously defined measures, allowing calculation logic to be reused across different business metrics. This approach helps maintain consistency and makes the model easier to maintain.
 
 ## 4. Report Pages
+
+The following screenshots showcase the layout and key components of each report page. For a more detailed look at the interactive features, filtering options, and report behavior, please refer to the demo recordings included in this repository.
+
 ### 4.1 Sales Overview
 
 Provides a consolidated overview of sales performance across the reporting period (2022–2024). The page presents key sales metrics, including Net Sales, Gross Sales, transaction volume, year-over-year and month-over-month growth, and average transaction value.
