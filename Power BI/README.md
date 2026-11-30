@@ -74,13 +74,18 @@ The following techniques are used throughout the report:
 
 In addition, several measures build on previously defined measures, allowing calculation logic to be reused across different business metrics. This approach helps maintain consistency and makes the model easier to maintain.
 
+## 4. Report Pages
+### 4.1 Sales Overview
+
+Provides a consolidated overview of sales performance across the reporting period (2022–2024). The page presents key sales metrics, including Net Sales, Gross Sales, transaction volume, year-over-year and month-over-month growth, and average transaction value.
+
+Interactive visualizations enable users to explore sales trends over time and compare regional performance, with filtering by year, month, and region.
+
+<img width="1660" height="740" alt="Sales_Overview" src="https://github.com/user-attachments/assets/258a4167-ef4a-46a7-b06f-648f50ddf85f" />
 
 
 
-
-
-
-## 4. Data Scope & Reporting Period
+## 5. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
 
 Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
@@ -88,16 +93,5 @@ Therefore, 2021 is excluded from standard business performance analyses and is n
 
 
 
----
-### • Źródło danych: Bezpośrednie połączenie z bazą MS SQL Server (import surowych tabel Fact... i Dim..., bez widoków, aby zbudować niezależną warstwę semantyczną).
 
-### Model danych (powerbi_data_model.png): Architektura Galaxy Schema (4 tabele faktów + 7 wymiarów, układ kaskadowy Waterfall).
-
-### Relacje i filtrowanie: Aktywna relacja po dacie rozpoczęcia subskrypcji (StartDate) oraz celowo nieaktywna relacja po dacie zakończenia (EndDate) przygotowana pod funkcję USERELATIONSHIP.
-
-###• Transformacje / Modelowanie:
-	• Utworzenie dedykowanej tabeli na miary (_Measures).
-	• Dodanie kalkulowanej kolumny MonthName_EN w DimCalendar (z sortowaniem po MonthNumber) w celu standaryzacji języka raportu i uniknięcia problemów z kodowaniem znaków.
-	• Lokalny filtr na wykresie trendu wykluczający techniczny rok 2021 (który zostaje w modelu wyłącznie jako baza do obliczeń konwersji odnowień w 2022 r.).
-## Pierwsze miary DAX (Strona Sales Overview): Net Sales, Gross Sales, Total Transactions, AVG Transaction Value, AVG Discount 
 
