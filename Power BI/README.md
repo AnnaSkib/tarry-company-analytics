@@ -99,6 +99,15 @@ Interactive visualizations enable users to track monthly performance, analyze co
 
 <img width="1617" height="728" alt="KPI_Targets" src="https://github.com/user-attachments/assets/cc6d9913-6d60-488d-93d8-3c1860e66b0b" />
 
+### 4.4 Customers
+
+Provides insights into customer activity, revenue contribution, and customer segmentation across different property types. The page presents key customer metrics, including the number of active customers, average revenue per customer, and average transactions per customer.
+
+Interactive visualizations enable users to compare revenue and customer distribution across property types and identify the top customers by Net Sales, with filtering by year, month, and property type.
+
+<img width="1591" height="728" alt="Customers" src="https://github.com/user-attachments/assets/302f9c1a-5b11-41a7-87e7-279b3ace0f9c" />
+
+
 
 ## 5. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
