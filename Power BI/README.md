@@ -108,8 +108,11 @@ Interactive visualizations enable users to compare revenue and customer distribu
 <img width="1591" height="728" alt="Customers" src="https://github.com/user-attachments/assets/302f9c1a-5b11-41a7-87e7-279b3ace0f9c" />
 
 
+## 5. Key Business Findings
 
-## 5. Data Scope & Reporting Period
+
+
+5. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
 
 Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
