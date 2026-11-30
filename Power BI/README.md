@@ -83,6 +83,14 @@ Interactive visualizations enable users to explore sales trends over time and co
 
 <img width="1660" height="740" alt="Sales_Overview" src="https://github.com/user-attachments/assets/258a4167-ef4a-46a7-b06f-648f50ddf85f" />
 
+### 4.2 Revenue Targets
+
+Focuses on evaluating sales performance against revenue targets. The page compares actual Net Sales with planned targets, presenting overall target realization and variance, monthly performance against targets, and individual sales representative results.
+
+Interactive visualizations allow users to assess target achievement across sales representatives and teams, with filtering by year, month, and sales representative.
+
+<img width="1630" height="733" alt="Revenue_Targets" src="https://github.com/user-attachments/assets/688972ce-fe9e-4790-97f6-d1a8277b9b8c" />
+
 
 
 ## 5. Data Scope & Reporting Period
