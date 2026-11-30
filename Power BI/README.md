@@ -113,14 +113,25 @@ Interactive visualizations enable users to compare revenue and customer distribu
 
 ## 5. Key Business Findings
 
-### Regional Sales Seasonality
+### 5.1. Revenue Growth Driven by Customer Acquisition and Engagement
+
+Net Sales increased by approximately 80% between 2022 and 2024, while the active customer base grew by 62%. Average revenue per customer increased by 11%, accompanied by a 7% rise in average transactions per customer. This indicates that revenue growth was supported not only by customer acquisition but also by increased customer activity and higher average revenue per customer.
+
+### 5.2. Customer Value Across Property Segments
+
+Apartments generated the highest total Net Sales (PLN 7.84 million) and had the largest customer base (984 customers). However, Resorts achieved the highest average revenue per customer at PLN 9,249.95 — approximately 16% more than Apartments (PLN 7,969.38), despite having only 231 customers.
+
+This highlights an important distinction between segment size and customer value: the largest segment in terms of revenue is not necessarily the one generating the highest revenue per customer.
+
+### 5.3. Regional Sales Seasonality
+
 Sales performance revealed distinct seasonal patterns across regions, particularly between coastal and inland markets.
 
 In 2024, monthly Net Sales in Zachodniopomorskie declined by approximately 66% between July and October, while Pomorskie recorded a decline of approximately 74% between June and October. In contrast, regions such as Małopolskie showed a stronger recovery towards the end of the year.
 
 These differences highlight the importance of region-specific sales and marketing strategies, particularly when planning activities outside peak tourist seasons.
 
-### Seasonal Patterns in Transaction Volume
+### 5.4. Seasonal Patterns in Transaction Volume
 
 Transaction volume followed a consistent seasonal pattern across all three years, increasing towards a July peak before declining significantly in the following months. Between July and October, transaction volume fell by 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024. This recurring pattern highlights the strong seasonality of customer booking activity, with a subsequent recovery towards the end of the year.
 
