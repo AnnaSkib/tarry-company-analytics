@@ -133,9 +133,11 @@ These differences highlight the importance of region-specific sales and marketin
 
 ### 5.4. Seasonal Patterns in Transaction Volume
 
-Transaction volume followed a consistent seasonal pattern across all three years, increasing towards a July peak before declining significantly in the following months. Between July and October, transaction volume fell by 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024. This recurring pattern highlights the strong seasonality of customer booking activity, with a subsequent recovery towards the end of the year.
+Transaction volume followed a consistent seasonal pattern across all three years, increasing towards a July peak before declining significantly in the following months. Between July and October, transaction volume fell by 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024, followed by a recovery towards the end of each year.
 
-### 5.5. Consistent Revenue Growth and Target Achievement
+This recurring pattern was also reflected in team-level performance. The comparison of actual results against monthly targets highlights the importance of accounting for seasonal fluctuations when evaluating team performance and setting operational expectations.
+
+### 5.5. Consistent Achievement of Revenue Targets
 
 Net Sales increased by approximately 80% between 2022 and 2024, while annual target realization remained consistently close to 100%. After narrowly missing the target in 2022 (99.39%), the company exceeded it in both 2023 (100.21%) and 2024 (100.42%). The positive variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating that revenue growth was accompanied by sustained target achievement.
 
@@ -162,10 +164,6 @@ Customer Retention maintained relatively stable conversion performance across al
 
 The team slightly missed its conversion target in 2022, exceeded it in 2023, and remained marginally above target in 2024. This indicates consistent performance in renewal conversion, with relatively small fluctuations around the target.
 
-### 5.10. Seasonal Patterns in Transaction Performance
-Transaction volumes followed a recurring seasonal pattern across all three years. Activity generally increased during the first half of the year, reaching its highest levels around June and July, before declining towards October. A recovery was then visible in November and December.
-
-This pattern was also reflected in the team-level results, suggesting that transaction activity was influenced by recurring seasonal demand rather than being evenly distributed throughout the year. The comparison of actual results against monthly targets also highlights the importance of accounting for seasonal fluctuations when evaluating team performance.
 
 ## 6. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
