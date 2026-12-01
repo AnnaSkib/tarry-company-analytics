@@ -139,23 +139,30 @@ Transaction volume followed a consistent seasonal pattern across all three years
 
 Net Sales increased by approximately 80% between 2022 and 2024, while annual target realization remained consistently close to 100%. After narrowly missing the target in 2022 (99.39%), the company exceeded it in both 2023 (100.21%) and 2024 (100.42%). The positive variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating that revenue growth was accompanied by sustained target achievement.
 
-### 5.6. Differences in Target Achievement Across Teams
+### 5.6. Differences in Sales Representative Performance
+Sales representative performance varied considerably across the reporting period. Agnieszka Zielińska achieved the highest overall revenue target realization at 112.41%, generating PLN 1.17 million in Net Sales against a target of PLN 1.04 million. She also exceeded her secondary KPI, reaching 112.62% of her transaction target (1,017 transactions against 903).
+
+In contrast, Wojciech Szymański recorded the lowest revenue target realization at 87.63%, with Net Sales of PLN 917.51 thousand against a target of PLN 1.05 million. His conversion rate reached 60.80%, falling 7.7 percentage points below the 68.50% target and resulting in 88.75% target realization.
+
+The comparison highlights differences in individual performance across two dimensions: revenue generation and team-specific operational KPIs.
+
+### 5.7. Differences in Target Achievement Across Teams
 
 Target realization varied across teams, revealing different performance patterns. Add-on Sales improved consistently, increasing from 99.70% in 2022 to 100.45% in 2023 and 100.88% in 2024. In contrast, Subscription Sales remained below target in all three years, although its performance gradually improved from 98.02% to 98.47%.
 
 Customer Retention exceeded its target in 2023 (100.92%), but fell slightly below target in 2024 (99.70%). These results highlight differences in team-level performance and identify Subscription Sales as the area with the most persistent gap against targets.
 
-### 5.7. KPI Target Achievement and Team Performance
+### 5.8. KPI Target Achievement and Team Performance
 The overall achievement of transaction targets improved steadily over the analyzed period, increasing from 98.88% in 2022 to 99.94% in 2023 and reaching 100.49% in 2024. While the company fell slightly short of its target in the first two years, it exceeded the target in 2024, with 8,004 transactions against a target of 7,965.
 
 This improvement was mainly supported by the Add-on Sales team, which increased its target realization from 99.24% in 2022 to 100.97% in 2024. In contrast, Subscription Sales remained below its transaction targets throughout the period, although its performance improved gradually from 98.01% to 98.51%.
 
-### 5.8. Stable Conversion Performance in Customer Retention
+### 5.9. Stable Conversion Performance in Customer Retention
 Customer Retention maintained relatively stable conversion performance across all three years. The actual conversion rate increased from 68.00% in 2022 to 69.37% in 2023, before settling at 68.62% in 2024, against a consistent target of 68.50%.
 
 The team slightly missed its conversion target in 2022, exceeded it in 2023, and remained marginally above target in 2024. This indicates consistent performance in renewal conversion, with relatively small fluctuations around the target.
 
-### 5.9. Seasonal Patterns in Transaction Performance
+### 5.10. Seasonal Patterns in Transaction Performance
 Transaction volumes followed a recurring seasonal pattern across all three years. Activity generally increased during the first half of the year, reaching its highest levels around June and July, before declining towards October. A recovery was then visible in November and December.
 
 This pattern was also reflected in the team-level results, suggesting that transaction activity was influenced by recurring seasonal demand rather than being evenly distributed throughout the year. The comparison of actual results against monthly targets also highlights the importance of accounting for seasonal fluctuations when evaluating team performance.
