@@ -37,7 +37,7 @@ The model also includes inactive relationships for alternative date-based analys
 
 An active one-to-one bidirectional relationship also connects FactRenewalOpportunities and FactSubscription through SubscriptionID.
 
-### 2.4. Data Scope & Reporting Period
+### 2.4 Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
 
 Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
