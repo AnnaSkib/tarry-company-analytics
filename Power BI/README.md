@@ -152,11 +152,11 @@ In contrast, Wojciech Szymański recorded the lowest revenue target realization 
 
 The comparison highlights differences in individual performance across two dimensions: revenue generation and team-specific operational KPIs.
 
-### 5.7. Differences in Target Achievement Across Teams
+### 5.7 Revenue Target Achievement Across Teams
 
-Target realization varied across teams, revealing different performance patterns. Add-on Sales improved consistently, increasing from 99.70% in 2022 to 100.45% in 2023 and 100.88% in 2024. In contrast, Subscription Sales remained below target in all three years, although its performance gradually improved from 98.02% to 98.47%.
+Target realization varied across teams, revealing different performance patterns. Add-on Sales improved consistently, increasing from 99.70% in 2022 to 100.45% in 2023 and 100.88% in 2024. In contrast, Subscription Sales remained below target throughout the reporting period, although its performance gradually improved from 98.02% in 2022 to 98.27% in 2023 and 98.47% in 2024.
 
-Customer Retention exceeded its target in 2023 (100.92%), but fell slightly below target in 2024 (99.70%). These results highlight differences in team-level performance and identify Subscription Sales as the area with the most persistent gap against targets.
+Customer Retention narrowly missed its target in 2022 (99.83%), exceeded it in 2023 (100.92%), but fell slightly below target again in 2024 (99.70%). These results highlight differences in team-level performance and identify Subscription Sales as the team with the most persistent gap against revenue targets.
 
 ### 5.8. KPI Target Achievement and Team Performance
 The overall achievement of transaction targets improved steadily over the analyzed period, increasing from 98.88% in 2022 to 99.94% in 2023 and reaching 100.49% in 2024. While the company fell slightly short of its target in the first two years, it exceeded the target in 2024, with 8,004 transactions against a target of 7,965.
