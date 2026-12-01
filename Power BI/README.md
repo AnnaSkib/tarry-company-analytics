@@ -158,10 +158,10 @@ Target realization varied across teams, revealing different performance patterns
 
 Customer Retention narrowly missed its target in 2022 (99.83%), exceeded it in 2023 (100.92%), but fell slightly below target again in 2024 (99.70%). These results highlight differences in team-level performance and identify Subscription Sales as the team with the most persistent gap against revenue targets.
 
-### 5.8. KPI Target Achievement and Team Performance
+### 5.8. Transaction Target Achievement Across Teams
 The overall achievement of transaction targets improved steadily over the analyzed period, increasing from 98.88% in 2022 to 99.94% in 2023 and reaching 100.49% in 2024. While the company fell slightly short of its target in the first two years, it exceeded the target in 2024, with 8,004 transactions against a target of 7,965.
 
-This improvement was mainly supported by the Add-on Sales team, which increased its target realization from 99.24% in 2022 to 100.97% in 2024. In contrast, Subscription Sales remained below its transaction targets throughout the period, although its performance improved gradually from 98.01% to 98.51%.
+Add-on Sales showed the strongest improvement, increasing its target realization from 99.24% in 2022 to 100.97% in 2024. In contrast, Subscription Sales remained below its transaction targets throughout the period, although its performance improved gradually from 98.01% to 98.51%.
 
 ### 5.9. Stable Conversion Performance in Customer Retention
 Customer Retention maintained relatively stable conversion performance across all three years. The actual conversion rate increased from 68.00% in 2022 to 69.37% in 2023, before settling at 68.62% in 2024, against a consistent target of 68.50%.
