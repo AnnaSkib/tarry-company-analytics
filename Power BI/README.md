@@ -135,6 +135,16 @@ These differences highlight the importance of region-specific sales and marketin
 
 Transaction volume followed a consistent seasonal pattern across all three years, increasing towards a July peak before declining significantly in the following months. Between July and October, transaction volume fell by 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024. This recurring pattern highlights the strong seasonality of customer booking activity, with a subsequent recovery towards the end of the year.
 
+### 5.5. Consistent Revenue Growth and Target Achievement
+
+Net Sales increased by approximately 80% between 2022 and 2024, while annual target realization remained consistently close to 100%. After narrowly missing the target in 2022 (99.39%), the company exceeded it in both 2023 (100.21%) and 2024 (100.42%). The positive variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating that revenue growth was accompanied by sustained target achievement.
+
+### 5.6. Differences in Target Achievement Across Teams
+
+Target realization varied across teams, revealing different performance patterns. Add-on Sales improved consistently, increasing from 99.70% in 2022 to 100.45% in 2023 and 100.88% in 2024. In contrast, Subscription Sales remained below target in all three years, although its performance gradually improved from 98.02% to 98.47%.
+
+Customer Retention exceeded its target in 2023 (100.92%), but fell slightly below target in 2024 (99.70%). These results highlight differences in team-level performance and identify Subscription Sales as the area with the most persistent gap against targets.
+
 ## 6. Data Scope & Reporting Period
 The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
 
