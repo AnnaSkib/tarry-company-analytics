@@ -113,9 +113,11 @@ Interactive visualizations enable users to compare revenue and customer distribu
 
 ## 5. Key Business Findings
 
-### 5.1. Revenue Growth Driven by Customer Acquisition and Engagement
+### 5.1 Revenue Growth and Customer Activity
 
-Net Sales increased by approximately 80% between 2022 and 2024, while the active customer base grew by 62%. Average revenue per customer increased by 11%, accompanied by a 7% rise in average transactions per customer. This indicates that revenue growth was supported not only by customer acquisition but also by increased customer activity and higher average revenue per customer.
+Net Sales increased by approximately 80% between 2022 and 2024, rising from PLN 8.66 million to PLN 15.62 million. Over the same period, the number of active customers grew by 62%, from 2,435 to 3,953. Average revenue per customer increased by 11%, while average transactions per customer rose by 7%.
+
+These results indicate that revenue growth was driven not only by an expanding active customer base but also by increased customer activity and higher average revenue per customer.
 
 ### 5.2. Customer Value Across Property Segments
 
@@ -125,7 +127,7 @@ This highlights an important distinction between segment size and customer value
 
 ### 5.3. Regional Sales Seasonality
 
-Sales performance revealed distinct seasonal patterns across regions, particularly between coastal and inland markets.
+Sales performance revealed distinct seasonal patterns across different regions.
 
 In 2024, monthly Net Sales in Zachodniopomorskie declined by approximately 66% between July and October, while Pomorskie recorded a decline of approximately 74% between June and October. In contrast, regions such as Małopolskie showed a stronger recovery towards the end of the year.
 
