@@ -137,9 +137,11 @@ Transaction volume followed a consistent seasonal pattern across all three years
 
 This recurring pattern was also reflected in team-level performance. The comparison of actual results against monthly targets highlights the importance of accounting for seasonal fluctuations when evaluating team performance and setting operational expectations.
 
-### 5.5. Consistent Achievement of Revenue Targets
+### 5.5 Consistent Achievement of Revenue Targets
 
-Net Sales increased by approximately 80% between 2022 and 2024, while annual target realization remained consistently close to 100%. After narrowly missing the target in 2022 (99.39%), the company exceeded it in both 2023 (100.21%) and 2024 (100.42%). The positive variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating that revenue growth was accompanied by sustained target achievement.
+The company maintained close alignment with its annual revenue targets throughout the reporting period, moving from a slight shortfall in 2022 (99.39%) to exceeding the targets in both 2023 (100.21%) and 2024 (100.42%).
+
+The positive target variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating progressively stronger performance against revenue targets.
 
 ### 5.6. Differences in Sales Representative Performance
 Sales representative performance varied considerably across the reporting period. Agnieszka Zielińska achieved the highest overall revenue target realization at 112.41%, generating PLN 1.17 million in Net Sales against a target of PLN 1.04 million. She also exceeded her secondary KPI, reaching 112.62% of her transaction target (1,017 transactions against 903).
