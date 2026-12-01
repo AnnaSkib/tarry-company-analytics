@@ -151,7 +151,7 @@ The company maintained close alignment with its annual revenue targets throughou
 The positive target variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating progressively stronger performance against revenue targets.
 
 ### 5.6 Differences in Sales Representative Performance
-Sales representative performance varied considerably across the reporting period. Agnieszka Zielińska achieved the highest overall revenue target realization at 112.41%, generating PLN 1.17 million in Net Sales against a target of PLN 1.04 million. She also exceeded her secondary KPI, reaching 112.62% of her transaction target (1,017 transactions against 903).
+Individual sales representatives achieved markedly different results across the reporting period. Agnieszka Zielińska achieved the highest overall revenue target realization at 112.41%, generating PLN 1.17 million in Net Sales against a target of PLN 1.04 million. She also exceeded her secondary KPI, reaching 112.62% of her transaction target (1,017 transactions against 903).
 
 In contrast, Wojciech Szymański recorded the lowest revenue target realization at 87.63%, with Net Sales of PLN 917.51 thousand against a target of PLN 1.05 million. His conversion rate reached 60.80%, falling 7.7 percentage points below the 68.50% target and resulting in 88.75% target realization.
 
