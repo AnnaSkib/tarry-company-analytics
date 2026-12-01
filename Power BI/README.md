@@ -31,11 +31,16 @@ The model also includes inactive relationships for alternative date-based analys
 
 **DueDate – FactRenewalOpportunities:** An inactive relationship with DimCalendar, activated in DAX using USERELATIONSHIP to analyze renewal opportunities by their due dates.
 
-**EndDate – FactSubscription:** An inactive relationship with DimCalendar, allowing subscription analysis based on end dates when explicitly activated.
+**EndDate – FactSubscription:** An inactive relationship with DimCalendar, retained in the model to provide an alternative date path for subscription analysis based on end dates.
 
 **DimProducts – DimTeams:** An inactive one-to-one relationship with bidirectional filtering, retained to avoid competing filter paths in the model.
 
 An active one-to-one bidirectional relationship also connects FactRenewalOpportunities and FactSubscription through SubscriptionID.
+
+### 2.4. Data Scope & Reporting Period
+The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
+
+Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
 
 ## 3. DAX Measures
 
@@ -68,9 +73,9 @@ The following techniques are used throughout the report:
 | **Filter Context Modification** | `CALCULATE`, `KEEPFILTERS` | Applying business-specific filters to calculations while retaining existing report filters, including team-specific transaction and renewal analyses. |
 | **Time Intelligence** | `SAMEPERIODLASTYEAR`, `DATEADD` | Comparing sales performance with the previous year and previous month. |
 | **Relationship Management** | `USERELATIONSHIP` | Activating an inactive relationship between the calendar table and renewal opportunity due dates to analyze renewal conversion by due date. |
-| **Variables and Reusable Expressions** | `VAR`, `RETURN` | Storing intermediate calculation results and separating calculation steps, particularly in time-based comparisons, renewal conversion, and target realization logic. |
-| **Conditional Logic** | `SWITCH`, `TRUE`, `IF`, `ISBLANK`, `NOT` | Implementing conditional calculations, selecting the appropriate secondary target realization metric, and handling missing values. |
-| **Safe Division** | `DIVIDE` | Calculating ratios, averages, and percentages while preventing division-by-zero errors. |
+| **Variables and Intermediate Calculations** | `VAR`, `RETURN` | Storing intermediate calculation results and separating calculation steps, particularly in time-based comparisons, renewal conversion, and target realization logic. |
+| **Conditional Logic** | `SWITCH`, `TRUE()`, `IF`, `ISBLANK`, `NOT`, `BLANK()` | Implementing conditional calculations, selecting the appropriate secondary target realization metric, and handling missing values. |
+| **Safe Division** | `DIVIDE` | Calculating ratios, averages, and percentages while safely handling zero denominators. |
 
 In addition, several measures build on previously defined measures, allowing calculation logic to be reused across different business metrics. This approach helps maintain consistency and makes the model easier to maintain.
 
@@ -80,7 +85,7 @@ The following screenshots showcase the layout and key components of each report 
 
 ### 4.1 Sales Overview
 
-Provides a consolidated overview of sales performance across the reporting period (2022–2024). The page presents key sales metrics, including Net Sales, Gross Sales, transaction volume, year-over-year and month-over-month growth, and average transaction value.
+Provides a consolidated overview of sales performance across the reporting period (2022–2024). The page presents key sales metrics, including Net Sales, Gross Sales, number of transactions, year-over-year and month-over-month growth, and average transaction value.
 
 Interactive visualizations enable users to explore sales trends over time and compare regional performance, with filtering by year, month, and region.
 
@@ -119,13 +124,13 @@ Net Sales increased by approximately 80% between 2022 and 2024, rising from PLN 
 
 These results indicate that revenue growth was driven not only by an expanding active customer base but also by increased customer activity and higher average revenue per customer.
 
-### 5.2. Customer Value Across Property Segments
+### 5.2 Customer Value Across Property Segments
 
 Apartments generated the highest total Net Sales (PLN 7.84 million) and had the largest customer base (984 customers). However, Resorts achieved the highest average revenue per customer at PLN 9,249.95 — approximately 16% more than Apartments (PLN 7,969.38), despite having only 231 customers.
 
 This highlights an important distinction between segment size and customer value: the largest segment in terms of revenue is not necessarily the one generating the highest revenue per customer.
 
-### 5.3. Regional Sales Seasonality
+### 5.3 Regional Sales Seasonality
 
 Sales performance revealed distinct seasonal patterns across different regions.
 
@@ -133,7 +138,7 @@ In 2024, monthly Net Sales in Zachodniopomorskie declined by approximately 66% b
 
 These differences highlight the importance of region-specific sales and marketing strategies, particularly when planning activities outside peak tourist seasons.
 
-### 5.4. Seasonal Patterns in Transaction Volume
+### 5.4 Seasonal Patterns in Transaction Volume
 
 Transaction volume followed a consistent seasonal pattern across all three years, increasing towards a July peak before declining significantly in the following months. Between July and October, transaction volume fell by 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024, followed by a recovery towards the end of each year.
 
@@ -145,7 +150,7 @@ The company maintained close alignment with its annual revenue targets throughou
 
 The positive target variance also increased from PLN 25,148 in 2023 to PLN 65,031 in 2024, indicating progressively stronger performance against revenue targets.
 
-### 5.6. Differences in Sales Representative Performance
+### 5.6 Differences in Sales Representative Performance
 Sales representative performance varied considerably across the reporting period. Agnieszka Zielińska achieved the highest overall revenue target realization at 112.41%, generating PLN 1.17 million in Net Sales against a target of PLN 1.04 million. She also exceeded her secondary KPI, reaching 112.62% of her transaction target (1,017 transactions against 903).
 
 In contrast, Wojciech Szymański recorded the lowest revenue target realization at 87.63%, with Net Sales of PLN 917.51 thousand against a target of PLN 1.05 million. His conversion rate reached 60.80%, falling 7.7 percentage points below the 68.50% target and resulting in 88.75% target realization.
@@ -158,21 +163,16 @@ Target realization varied across teams, revealing different performance patterns
 
 Customer Retention narrowly missed its target in 2022 (99.83%), exceeded it in 2023 (100.92%), but fell slightly below target again in 2024 (99.70%). These results highlight differences in team-level performance and identify Subscription Sales as the team with the most persistent gap against revenue targets.
 
-### 5.8. Transaction Target Achievement Across Teams
+### 5.8 Transaction Target Achievement Across Teams
 The overall achievement of transaction targets improved steadily over the analyzed period, increasing from 98.88% in 2022 to 99.94% in 2023 and reaching 100.49% in 2024. While the company fell slightly short of its target in the first two years, it exceeded the target in 2024, with 8,004 transactions against a target of 7,965.
 
 Add-on Sales showed the strongest improvement, increasing its target realization from 99.24% in 2022 to 100.97% in 2024. In contrast, Subscription Sales remained below its transaction targets throughout the period, although its performance improved gradually from 98.01% to 98.51%.
 
-### 5.9. Stable Conversion Performance in Customer Retention
+### 5.9 Stable Conversion Performance in Customer Retention
 Customer Retention maintained relatively stable conversion performance across all three years. The actual conversion rate increased from 68.00% in 2022 to 69.37% in 2023, before settling at 68.62% in 2024, against a consistent target of 68.50%.
 
 The team slightly missed its conversion target in 2022, exceeded it in 2023, and remained marginally above target in 2024. This indicates consistent performance in renewal conversion, with relatively small fluctuations around the target.
 
-
-## 6. Data Scope & Reporting Period
-The primary reporting period covers 2022–2024. Data from 2021 is retained solely for historical context, supporting the analysis of subscription renewal conversion in 2022 by providing the necessary subscription history.
-
-Therefore, 2021 is excluded from standard business performance analyses and is not included in the reporting period displayed across the Power BI report pages.
 
 
 
