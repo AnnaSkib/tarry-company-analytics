@@ -13,7 +13,7 @@ in the Tarry Company Analytics Power BI report.
 
 Calculates sales revenue before discounts.
 
-``` dax
+```
 Gross Sales =
 SUMX(
     FactSales,
