@@ -174,7 +174,13 @@ Customer Retention maintained relatively stable conversion performance across al
 
 The team slightly missed its conversion target in 2022, exceeded it in 2023, and remained marginally above target in 2024. This indicates consistent performance in renewal conversion, with relatively small fluctuations around the target.
 
+### 6. Project Ownership & Report Access
 
+Tarry Company Analytics is an independently conceived and developed project, designed and built from the ground up. All key components — from the business scenario and synthetic dataset to the data architecture, data model, analytical logic, DAX measures, and Power BI report — were independently planned and implemented as part of this project.
+
+The Power BI report file (.pbix) is intentionally not included in the public repository due to intellectual property protection and the need to safeguard the original project assets, including the custom-designed data model and business logic.
+
+To ensure transparency and enable a thorough review of the work, the repository provides report screenshots, technical documentation, SQL implementations, DAX measures, and interactive demo recordings.
 
 
 
