@@ -60,6 +60,7 @@ The measures are organized into the following analytical areas:
 | **Conversion & Retention** | Conversion Target %, Conversion Realization %, Conversion Gap (p.p.), Secondary Target Realization % |
 
 These measures enable consistent performance monitoring, target evaluation, time-based comparisons, and team-level analysis.
+For detailed DAX implementations, including the formulas of all 20 measures, please refer to the dedicated [DAX Measures](./DAX_Measures.md) file.
 
 ### 3.2 DAX Techniques
 
