@@ -7,7 +7,7 @@ This folder contains the database structure documentation for the TarryCompany S
 
 ## Data model
 
-[View the database schema diagram](./database_schema.svg)
+[View the database schema diagram](./database_schema.png)
 
 ## Files
 
