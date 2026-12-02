@@ -6,6 +6,8 @@ Ten folder zawiera dokumentację struktury bazy danych projektu Tarry Company Sa
 
 ## Model danych
 
+[Zobacz diagram schematu bazy danych](./database_schema.svg)
+
 ## Pliki
 
 database_schema.svg – wizualny diagram bazy danych przedstawiający tabele, kolumny, klucze główne, klucze obce oraz relacje między tabelami.
