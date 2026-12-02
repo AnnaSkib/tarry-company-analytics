@@ -6,7 +6,7 @@ Ten folder zawiera dokumentację struktury bazy danych projektu Tarry Company Sa
 
 ## Model danych
 
-[Zobacz diagram schematu bazy danych](./database_schema.svg)
+[Zobacz diagram schematu bazy danych](./database_schema.png)
 
 ## Pliki
 
