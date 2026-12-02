@@ -7,6 +7,8 @@ This folder contains the database structure documentation for the TarryCompany S
 
 ## Data model
 
+[View the database schema diagram](./database_schema.svg)
+
 ## Files
 
 - `database_schema.svg` - visual database diagram showing tables, columns, primary keys, foreign keys and relationships.
