@@ -14,13 +14,13 @@ W procesie przygotowania i analizy danych wykorzystano następujące narzędzia:
 
 - **Power Query** – importowanie danych z 11 tabel źródłowych, kontrola i zmiana typów danych oraz transformacje niezbędne do dalszej analizy.
 - **Power Pivot** – budowa wielotabelowego modelu danych i definiowanie relacji między tabelami.
-- **PivotTables** – analiza danych pochodzących z modelu danych oraz tworzenie zestawień i wizualizacji.
+- **Tabele przestawne** – analiza danych pochodzących z modelu danych oraz tworzenie zestawień i wizualizacji.
 
 ### Transformacje w Power Query
 
-W Power Query przygotowano dodatkowe zapytania wspierające analizy sprzedaży i realizacji targetów:
+W Power Query przygotowano dodatkowe zapytania wspierające analizy sprzedaży i realizacji celów:
 
-- **Sales_Monthly** – przygotowanie danych sprzedażowych za lata 2022–2024 oraz agregacja według handlowca, roku i miesiąca. Utworzono trzy miary agregujące: `TotalSales`, `TransactionsCount` i `TotalQuantity`.
+- **Sales_Monthly** – przygotowanie danych sprzedażowych za lata 2022–2024 oraz agregacja według handlowca, roku i miesiąca. Utworzono trzy wartości zagregowane: `TotalSales`, `TransactionsCount` i `TotalQuantity`.
 - **Sales_Target_Analysis** – połączenie danych z `FactTargets` i `Sales_Monthly` za pomocą operacji Left Outer Join, z wykorzystaniem identyfikatora handlowca, roku i miesiąca. Dopasowanie objęło wszystkie 540 wierszy tabeli `FactTargets`.
 
 ## 3. Model danych
