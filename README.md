@@ -4,13 +4,13 @@
 
 ## Project Overview
 
-Tarry Company Analytics is an independently conceived and developed, end-to-end Business Intelligence project built from scratch to simulate the analytical environment of a fictional accommodation marketplace with multiple revenue streams.
+Tarry Company Analytics is an end-to-end Business Intelligence project designed and developed from scratch to simulate the analytical environment of a fictional accommodation marketplace with multiple revenue streams.
 
-Unlike portfolio projects built around publicly available datasets, this project is based on an original business concept and a custom-designed synthetic dataset. The fictional business model, database architecture, analytical requirements, and underlying data were independently designed and created specifically for this project.
+Unlike portfolio projects built around publicly available datasets, Tarry Company Analytics is based on an original business concept and a custom-designed synthetic dataset. The business model, database architecture, analytical requirements, and underlying data were created specifically for this project.
 
-The concept and business processes are inspired by my professional experience in commercial business environments, particularly in sales operations, customer management, performance monitoring, and KPI reporting. This practical perspective shaped the business scenarios, analytical requirements, and reporting logic reflected throughout the project.
+The project reflects my professional experience in business analysis, sales operations, customer management, performance monitoring, and KPI reporting. These areas shaped the business scenarios, analytical requirements, and reporting logic applied throughout the project.
 
-The objective was to design and develop a complete analytical ecosystem — from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
+The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
 ## Project Highlights
 
