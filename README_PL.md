@@ -11,3 +11,37 @@ W przeciwieństwie do projektów portfolio opartych na ogólnodostępnych zbiora
 Projekt odzwierciedla moje doświadczenie zawodowe w analizie biznesowej, operacjach sprzedażowych, zarządzaniu klientami, monitorowaniu wyników oraz raportowaniu KPI. Obszary te wpłynęły na opracowane scenariusze biznesowe, wymagania analityczne i logikę raportowania zastosowaną w całym projekcie.
 
 Projekt obejmuje cały proces Business Intelligence – od definiowania wymagań biznesowych i projektowania relacyjnej bazy danych, przez transformację danych i modelowanie analityczne, po analizy biznesowe i interaktywne raportowanie.
+
+## Kontekst biznesowy i cele analityczne
+
+### Kontekst biznesowy
+
+Tarry Company to fikcyjna platforma działająca na rynku noclegowym, która publikuje i promuje oferty obiektów noclegowych w imieniu ich właścicieli.
+
+### Źródła przychodów
+
+Model biznesowy firmy opiera się na dwóch źródłach przychodów:
+
+- **Subskrypcje roczne** – właściciele obiektów noclegowych uiszczają roczną opłatę za publikowanie swoich obiektów na platformie.
+- **Dodatkowe usługi promowania ofert** – w trakcie trwania subskrypcji właściciele mogą dokupić dodatkowe punkty promocyjne, które zwiększają widoczność i pozycję ich obiektów na liście ofert.
+
+### Zespoły sprzedażowe
+
+Działalność sprzedażowa firmy jest zorganizowana w ramach trzech wyspecjalizowanych zespołów, z których każdy odpowiada za odrębny obszar działalności:
+
+- **Subscription Sales** – odpowiada za pozyskiwanie nowych klientów i sprzedaż rocznych subskrypcji.
+- **Customer Retention** – odpowiada za przedłużanie subskrypcji i utrzymanie klientów.
+- **Add-on Sales** – odpowiada za sprzedaż dodatkowych punktów promocyjnych.
+
+### Cele analityczne
+
+Projekt koncentruje się na dostarczaniu wsparcia analitycznego w zakresie monitorowania wyników sprzedaży i podejmowania decyzji biznesowych dotyczących głównych źródeł przychodów oraz działalności sprzedażowej firmy.
+
+Główne cele analityczne obejmują:
+
+- Monitorowanie wyników przychodowych ze sprzedaży subskrypcji i dodatkowych usług promocyjnych.
+- Ocenę realizacji celów sprzedażowych na poziomie firmy, zespołów i poszczególnych handlowców.
+- Analizę aktywności klientów, struktury przychodów oraz wyników w podziale na segmenty obiektów i regiony.
+- Identyfikację trendów sprzedażowych, wzorców sezonowości i zmian w liczbie transakcji.
+- Monitorowanie odnowień subskrypcji, utrzymania klientów i wyników konwersji.
+- Porównywanie wyników zespołów sprzedażowych i poszczególnych handlowców w celu identyfikacji różnic oraz obszarów wymagających uwagi.
