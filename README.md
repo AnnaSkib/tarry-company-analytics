@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-Tarry Company Analytics is an end-to-end Business Intelligence project designed and developed from scratch to simulate the analytical environment of a fictional accommodation marketplace with multiple revenue streams.
+**Tarry Company Analytics** is an end-to-end Business Intelligence project designed and developed from scratch to simulate the analytical environment of a fictional accommodation marketplace with multiple revenue streams.
 
 Unlike portfolio projects built around publicly available datasets, Tarry Company Analytics is based on an original business concept and a custom-designed synthetic dataset. The business model, database architecture, analytical requirements, and underlying data were created specifically for this project.
 
@@ -24,7 +24,7 @@ The project is organized into three complementary analytical modules, each cover
 
 ### Business Context
 
-Tarry Company is a fictional accommodation marketplace that publishes and promotes accommodation listings on behalf of property owners.
+**Tarry Company** is a fictional accommodation marketplace that publishes and promotes accommodation listings on behalf of property owners.
 
 ### Revenue Streams
 
