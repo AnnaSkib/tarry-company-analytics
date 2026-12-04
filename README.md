@@ -49,33 +49,33 @@ The key analytical objectives include:
 
 ## Project Highlights
 
-**1. End-to-End BI Development**
+### 1. End-to-End BI Solution
 
-Designed and developed an end-to-end Business Intelligence solution covering the analytical lifecycle, from business requirements and database design to reporting and business insights.
+Designed and developed an end-to-end Business Intelligence solution covering the entire analytical lifecycle, from business requirements and database design to data preparation, analytical modeling, reporting, and business insights.
 
-**2. Custom Business Model & Synthetic Dataset**
+### 2. Custom Business Model & Synthetic Dataset
 
-Created a custom accommodation marketplace business model and synthetic dataset representing multiple business processes, including subscription sales, customer retention and additional property positioning services.
+Created an original business model for a fictional accommodation marketplace and a custom-designed synthetic dataset representing multiple business processes, including annual subscription sales, customer retention, and additional listing promotion services.
 
-**3. Relational Database Design & Data Modeling**
+### 3. Relational Database Design & Data Modeling
 
-Designed a relational SQL Server database with interconnected fact and dimension tables, primary and foreign key constraints, and relationships supporting multiple business processes and analytical scenarios.
+Designed a relational SQL Server database consisting of 11 interconnected tables, including 4 fact tables and 7 dimension tables, with primary and foreign key constraints and relationships supporting multiple business processes.
 
-**4. SQL Development & Reporting Layer**
+### 4. SQL Development & Business Analysis
 
-Developed reusable SQL views and analytical queries using T-SQL, multi-table JOINs, Common Table Expressions (CTEs), window functions, aggregations and business-oriented logic.
+Developed 9 reusable SQL views and 4 analytical business queries to support customer retention analysis, sales performance monitoring, and revenue reporting using T-SQL, CTEs, window functions, and multi-table joins.
 
-**5. Excel Analysis**
+### 5. Excel Data Preparation & Analysis
 
-Used Power Query, Power Pivot and PivotTables for data preparation, analytical modeling and ad hoc business analysis.
+Performed ad hoc business analysis to identify sales trends, compare regional performance, and evaluate sales representative effectiveness.
 
-**6. Power BI Data Modeling & DAX**
+### 6. Power BI Data Modeling & DAX
 
-Developed analytical data models and DAX measures to support KPI calculations and multi-dimensional business analysis.
+Designed an analytical data model and developed 20 DAX measures to support KPI calculations, sales performance monitoring, target achievement analysis, and multi-dimensional business analysis.
 
-**7. Business Intelligence Reporting & Visualization**
+### 7. Interactive Reporting & Business Insights
 
-Designed interactive Power BI dashboards and reports to monitor business performance and translate analytical findings into actionable business insights.
+Designed an interactive four-page Power BI report providing insights into sales performance, revenue growth, KPI attainment, customer retention, and business trends.
 
 ## Data Model & Architecture
 
