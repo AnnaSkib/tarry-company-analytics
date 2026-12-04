@@ -12,6 +12,13 @@ The project reflects my professional experience in business analysis, sales oper
 
 The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
+## Analytical Components & Documentation
+
+The project is organized into three complementary analytical modules, each covering a different stage of the Business Intelligence workflow.
+
+- **SQL – Database Development & Analysis:** Relational database design, SQL views, and business-oriented analytical queries. [Explore SQL Module](./SQL/)
+- **Excel – Data Preparation & Business Analysis:** Power Query transformations, Power Pivot data modeling, and PivotTable-based analysis. [Explore Excel Module](./Excel/)
+- **Power BI – Data Modeling & Reporting:** Analytical data modeling, DAX measures, interactive reporting, and business performance analysis. [Explore Power BI Module](./Power%20BI/)
 
 ## Business Context & Objectives
 
@@ -129,19 +136,3 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 - **Relationship Design:** Most relationships follow a one-to-many cardinality with single-direction filtering. An inactive one-to-one relationship between `DimProducts` and `DimTeams` is retained to avoid competing filter paths. Team-level analysis is handled through the active relationship path between `DimSalesRep` and `DimTeams`.
 
 - **Inactive Date Relationships:** Inactive relationships between `DimCalendar` and `FactRenewalOpportunities` (via `DueDate`) and between `DimCalendar` and `FactSubscription` (via `EndDate`) provide alternative date-filtering paths for specific analytical scenarios.
-
-## Project Structure
-
-- [SQL](./SQL/) – Database design, reporting views and business-oriented analytical queries.
-- [Excel](./Excel/) – Power Query, Power Pivot and Excel ad hoc business analysis.
-- [Power BI](./Power%20BI/) – Data modeling, DAX and interactive reporting.
-
----
-
-#### Project & Dataset Disclaimer
-
-All business entities, organizational structures, database schemas and dataset records were independently designed and created specifically for this portfolio project.
-
-The dataset is fully synthetic and was developed to simulate realistic business scenarios related to sales, subscriptions, customer management, target achievement and renewal opportunities.
-
-No real company, customer, employee or transactional data was used.
