@@ -12,6 +12,41 @@ The project reflects my professional experience in business analysis, sales oper
 
 The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
+
+## Business Context & Objectives
+
+### Business Context
+
+Tarry Company is a fictional accommodation marketplace that publishes and promotes accommodation listings on behalf of property owners.
+
+### Revenue Streams
+
+The company's business model is based on two revenue streams:
+
+- **Annual Subscriptions** – property owners pay an annual fee to list their properties on the platform.
+- **Additional Listing Promotion Services** – during the subscription period, property owners can purchase additional promotion points to improve the visibility and ranking of their listings.
+
+### Sales Teams
+
+The company's sales operations are organized into three dedicated teams, each responsible for a distinct area of the business:
+
+- **Subscription Sales** - responsible for acquiring new customers and selling annual subscriptions.
+- **Customer Retention** - responsible for subscription renewals and customer retention.
+- **Add-on Sales** - responsible for selling additional listing promotion points.
+
+### Analytical Objectives
+
+The project focuses on providing analytical support for sales performance monitoring and business decision-making across the company's main revenue streams and sales operations.
+
+The key analytical objectives include:
+
+- Monitoring revenue performance across subscription sales and additional promotion services.
+- Evaluating sales target achievement at company, team, and individual sales representative levels.
+- Analyzing customer activity, revenue contribution, and performance across property segments and regions.
+- Identifying sales trends, seasonal patterns, and changes in transaction volumes.
+- Monitoring subscription renewals, customer retention, and conversion performance.
+- Comparing sales team and individual performance to identify differences and areas requiring attention.
+
 ## Project Highlights
 
 **1. End-to-End BI Development**
