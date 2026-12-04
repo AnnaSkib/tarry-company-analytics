@@ -115,18 +115,20 @@ The solution combines three complementary analytical environments:
 
 ## Data Model & Architecture
 
-The analytical data model follows a Galaxy Schema (Fact Constellation) approach, with multiple fact tables connected through shared dimensions to support integrated analysis across sales performance, customer activity, regional results, sales targets, subscriptions and renewal opportunities.
+The relational database consists of 11 tables: four fact tables and seven dimension tables. The fact tables — `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` — represent distinct business processes, each capturing data at its respective level of granularity. The seven dimension tables provide descriptive context for analyzing these processes across relevant business entities and attributes.
 
 <img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4db19fbd-25ff-44c1-a7fc-c6747c3fcf0d" />
 
 
 ### Key Modeling Highlights
 
-* **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` capture different business processes and performance metrics at their respective levels of granularity.
-  
-* **Conformed Dimensions:** Shared dimension tables (DimCalendar, DimCustomer, DimSalesRep, DimProducts, DimTeams, DimRegion, DimPropertyType) enable consistent filtering and analysis across related business processes.
-  
-* **Inactive Relationships:** An inactive relationship between DimProducts and DimTeams is retained to avoid competing filter paths. Team-level analysis can be performed through the relationship between DimSalesRep and DimTeams.
+- **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` represent distinct business processes, each capturing data at its respective level of granularity.
+
+- **Conformed Dimensions:** Shared dimensions support consistent filtering and integrated analysis across related business processes. The model includes seven dimension tables: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, and `DimPropertyType`.
+
+- **Relationship Design:** Most relationships follow a one-to-many cardinality with single-direction filtering. An inactive one-to-one relationship between `DimProducts` and `DimTeams` is retained to avoid competing filter paths. Team-level analysis is handled through the active relationship path between `DimSalesRep` and `DimTeams`.
+
+- **Inactive Date Relationships:** Inactive relationships between `DimCalendar` and `FactRenewalOpportunities` (via `DueDate`) and between `DimCalendar` and `FactSubscription` (via `EndDate`) provide alternative date-filtering paths for specific analytical scenarios.
 
 ## Project Structure
 
