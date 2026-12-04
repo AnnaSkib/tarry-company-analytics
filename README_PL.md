@@ -75,3 +75,37 @@ Zaprojektowałam model danych na potrzeby analiz oraz opracowałam 20 miar DAX w
 ### 7. Interaktywne raportowanie i wnioski biznesowe
 
 Zaprojektowałam interaktywny raport Power BI składający się z czterech stron, dostarczający wniosków dotyczących wyników sprzedaży, wzrostu przychodów, realizacji celów KPI, utrzymania klientów oraz trendów biznesowych.
+
+## Architektura rozwiązania i przepływ pracy BI
+
+Projekt Tarry Company Analytics realizuje kompleksowy proces Business Intelligence, łącząc przygotowanie danych, budowę relacyjnej bazy danych, analitykę oraz raportowanie biznesowe.
+
+Rozwiązanie opiera się na SQL Server jako centralnym źródle danych, natomiast Excel i Power BI pełnią odrębne funkcje analityczne.
+
+### Przegląd architektury
+
+Proces realizacji projektu obejmuje następujące etapy:
+
+1. **Przygotowanie danych syntetycznych** – autorski zbiór danych syntetycznych został przygotowany w Excelu i wykorzystany jako podstawa do utworzenia relacyjnej bazy danych SQL Server.
+2. **Budowa bazy danych i analityka SQL** – dane zostały uporządkowane w relacyjnej bazie składającej się z tabel faktów i wymiarów. Utworzono widoki SQL i zapytania analityczne wspierające raportowanie oraz analizy biznesowe.
+3. **Analiza w Excelu** – dane z SQL Server zostały wykorzystane w odrębnym module analitycznym w Excelu, obejmującym transformacje Power Query, modelowanie danych w Power Pivot oraz analizy z wykorzystaniem tabel przestawnych.
+4. **Raportowanie w Power BI** – dane zostały zaimportowane bezpośrednio z SQL Server do Power BI, gdzie opracowano model analityczny, miary DAX, interaktywne raporty i wnioski biznesowe.
+
+### Przepływ pracy od początku do końca
+
+```mermaid
+flowchart TD
+    A["Przygotowanie danych syntetycznych - Excel"] --> B["SQL Server - Relacyjna baza danych"]
+    B --> C["Widoki SQL i zapytania analityczne"]
+    B --> D["Analiza w Excelu - Power Query, Power Pivot, tabele przestawne"]
+    B --> E["Power BI - modelowanie danych i DAX"]
+    E --> F["Interaktywne raportowanie i wnioski biznesowe"]
+```
+
+### Komponenty analityczne
+
+Rozwiązanie łączy trzy uzupełniające się środowiska analityczne:
+
+- **SQL Server** – relacyjne przechowywanie danych, struktura bazy danych, wielokrotnego użytku widoki SQL oraz zapytania analityczne ukierunkowane na potrzeby biznesowe.
+- **Excel** – przygotowanie danych, transformacje Power Query, modelowanie w Power Pivot oraz doraźne analizy biznesowe.
+- **Power BI** – modelowanie danych analitycznych, obliczenia DAX, interaktywne raportowanie i monitorowanie wyników biznesowych.
