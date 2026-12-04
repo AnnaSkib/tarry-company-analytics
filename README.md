@@ -77,6 +77,42 @@ Designed an analytical data model and developed 20 DAX measures to support KPI c
 
 Designed an interactive four-page Power BI report providing insights into sales performance, revenue growth, KPI attainment, customer retention, and business trends.
 
+
+
+## Solution Architecture & BI Workflow
+
+The Tarry Company Analytics project follows an end-to-end Business Intelligence workflow, combining data preparation, relational database development, analytical processing, and business reporting.
+
+The solution is built around SQL Server as the central data source, with Excel and Power BI serving as separate analytical environments.
+
+### Architecture Overview
+
+The project workflow consists of the following stages:
+
+1. **Synthetic Data Preparation** – the original synthetic dataset was prepared in Excel and used as the foundation for developing the relational SQL Server database.
+2. **Database Development & SQL Analytics** – the dataset was structured into a relational database consisting of fact and dimension tables. SQL views and analytical queries were developed to support business reporting and analysis.
+3. **Excel Analysis** – data from SQL Server was used in a separate Excel analytical module, involving Power Query transformations, Power Pivot data modeling, and PivotTable-based business analysis.
+4. **Power BI Reporting** – data was imported directly from SQL Server into Power BI, where the analytical data model, DAX measures, interactive reports, and business insights were developed.
+
+### End-to-End Workflow
+
+```mermaid
+flowchart TD
+    A["Synthetic Dataset Preparation<br/>Excel"] --> B["SQL Server<br/>Relational Database"]
+    B --> C["SQL Views &<br/>Analytical Queries"]
+    B --> D["Excel Analysis<br/>Power Query · Power Pivot · PivotTables"]
+    B --> E["Power BI<br/>Data Modeling & DAX"]
+    E --> F["Interactive Reporting<br/>Business Insights"]
+``` 
+
+### Analytical Components
+
+The solution combines three complementary analytical environments:
+
+- **SQL Server** – relational data storage, database structure, reusable views, and business-oriented analytical queries.
+- **Excel** – data preparation, Power Query transformations, Power Pivot modeling, and ad hoc business analysis.
+- **Power BI** – analytical data modeling, DAX calculations, interactive reporting, and business performance monitoring.
+
 ## Data Model & Architecture
 
 The analytical data model follows a Galaxy Schema (Fact Constellation) approach, with multiple fact tables connected through shared dimensions to support integrated analysis across sales performance, customer activity, regional results, sales targets, subscriptions and renewal opportunities.
