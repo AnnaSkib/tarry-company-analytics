@@ -45,3 +45,33 @@ Główne cele analityczne obejmują:
 - Identyfikację trendów sprzedażowych, wzorców sezonowości i zmian w liczbie transakcji.
 - Monitorowanie odnowień subskrypcji, utrzymania klientów i wyników konwersji.
 - Porównywanie wyników zespołów sprzedażowych i poszczególnych handlowców w celu identyfikacji różnic oraz obszarów wymagających uwagi.
+
+## Najważniejsze elementy projektu
+
+### 1. Kompleksowe rozwiązanie Business Intelligence
+
+Samodzielnie zaprojektowałam i opracowałam kompleksowe rozwiązanie Business Intelligence obejmujące cały cykl analityczny – od określenia wymagań biznesowych i zaprojektowania bazy danych, przez przygotowanie danych i modelowanie analityczne, aż po raportowanie i formułowanie wniosków biznesowych.
+
+### 2. Autorski model biznesowy i syntetyczny zbiór danych
+
+Stworzyłam autorski model biznesowy fikcyjnej platformy noclegowej oraz zaprojektowany na potrzeby projektu syntetyczny zbiór danych odzwierciedlający różne procesy biznesowe, w tym sprzedaż rocznych subskrypcji, utrzymanie klientów oraz dodatkowe usługi promowania ofert.
+
+### 3. Projektowanie relacyjnej bazy danych i modelowanie danych
+
+Zaprojektowałam relacyjną bazę danych w SQL Server, składającą się z 11 powiązanych tabel, w tym 4 tabel faktów i 7 tabel wymiarów, z kluczami głównymi i obcymi oraz relacjami wspierającymi różne procesy biznesowe.
+
+### 4. Programowanie w SQL i analizy biznesowe
+
+Opracowałam 9 wielokrotnego użytku widoków SQL oraz 4 zapytania analityczne wspierające analizę utrzymania klientów, monitorowanie wyników sprzedaży i raportowanie przychodów. Wykorzystałam T-SQL, wyrażenia CTE, funkcje okna oraz złączenia wielu tabel.
+
+### 5. Przygotowanie danych i analizy biznesowe w Excelu
+
+Przeprowadziłam analizy ad hoc w celu identyfikacji trendów sprzedażowych, porównania wyników regionalnych oraz oceny efektywności poszczególnych handlowców.
+
+### 6. Modelowanie danych i DAX w Power BI
+
+Zaprojektowałam model danych na potrzeby analiz oraz opracowałam 20 miar DAX wspierających obliczanie wskaźników KPI, monitorowanie wyników sprzedaży, analizę realizacji celów oraz wielowymiarową analizę biznesową.
+
+### 7. Interaktywne raportowanie i wnioski biznesowe
+
+Zaprojektowałam interaktywny raport Power BI składający się z czterech stron, dostarczający wniosków dotyczących wyników sprzedaży, wzrostu przychodów, realizacji celów KPI, utrzymania klientów oraz trendów biznesowych.
