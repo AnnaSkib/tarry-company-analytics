@@ -74,7 +74,7 @@ Developed 9 reusable SQL views and 4 analytical business queries to support cust
 
 ### 5. Excel Data Preparation & Analysis
 
-Performed ad hoc business analysis to identify sales trends, compare regional performance, and evaluate sales representative effectiveness.
+Built an analytical data model in Excel using Power Query for data transformation and Power Pivot for relational modeling. Created 3 PivotTable-based analyses to examine monthly sales trends, regional performance, and sales representative results.
 
 ### 6. Power BI Data Modeling & DAX
 
