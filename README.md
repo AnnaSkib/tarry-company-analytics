@@ -87,9 +87,22 @@ Designed an analytical data model and developed 20 DAX measures to support KPI c
 
 Designed an interactive four-page Power BI report providing insights into sales performance, revenue growth, KPI attainment, customer retention, and business trends.
 
+
 ## Key Business Insights
 
-For detailed analyses, findings, and interactive reporting, explore the [Excel](./Excel/) and [Power BI](./Power%20BI/) modules.
+### 1. Customer Value Across Property Segments
+
+Apartments generated the highest total Net Sales (PLN 7.84M) and served the largest customer base (984 customers). However, Resorts achieved 16% higher average revenue per customer (PLN 9,249.95 vs. PLN 7,969.38), despite having only 231 customers. This suggests an opportunity to investigate the factors driving higher customer value in the Resorts segment, such as transaction frequency, average transaction value, and product mix.
+
+### 2. Persistent Revenue Target Gaps in Subscription Sales
+
+Subscription Sales remained below its revenue targets throughout 2022–2024, with target achievement improving only slightly from 98.02% to 98.47%. The recurring gap points to an area requiring further management attention. A closer review of the team's sales process and performance drivers could help identify the reasons behind the shortfall.
+
+### 3. Recurring Seasonality in Transaction Volume
+
+Transaction volume consistently peaked in July before declining towards October. The July–October decrease amounted to 33.7% in 2022, 37.0% in 2023, and 39.8% in 2024, followed by a recovery towards year-end. This recurring pattern highlights the importance of incorporating seasonality into monthly target setting, resource allocation, and sales planning.
+
+*For more detailed analyses and findings, explore the [Excel](./Excel/) and [Power BI](./Power%20BI/) modules.*
 
 ## Solution Architecture & BI Workflow
 
