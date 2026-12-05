@@ -132,6 +132,14 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 
 - **Inactive Date Relationships:** Inactive relationships between `DimCalendar` and `FactRenewalOpportunities` (via `DueDate`) and between `DimCalendar` and `FactSubscription` (via `EndDate`) provide alternative date-filtering paths for specific analytical scenarios.
 
+## Intellectual Property & Project Access
+
+To protect the intellectual property of this original business concept and custom-designed dataset, the underlying database and Power BI `.pbix` source file are not publicly included in this repository.
+
+The project implementation is documented across the repository modules, including SQL scripts, DAX measures, data model diagrams, and report screenshots.
+
+An interactive walkthrough of the Power BI report can be arranged upon request during the recruitment process.
+
 ## Project Scope & Data Disclaimer
 
 The primary reporting period covers 2022–2024. Data from 2021 are retained solely to provide historical context for subscription renewal analysis in 2022 and are excluded from standard business performance reporting.
