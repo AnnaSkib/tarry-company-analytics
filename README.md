@@ -62,7 +62,7 @@ The key analytical objectives include:
 
 ### 1. End-to-End BI Solution
 
-Delivered an end-to-end BI solution integrating database development, SQL analysis, Excel-based data exploration, and Power BI reporting.
+Designed and developed an end-to-end Business Intelligence solution covering the entire analytical lifecycle — from defining business requirements and database design to data preparation, analytical modeling, reporting, and business insights.
 
 ### 2. Custom Business Model & Synthetic Dataset
 
