@@ -12,6 +12,9 @@ The project reflects my professional experience in business analysis, sales oper
 
 The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
+<img width="1600" height="754" alt="kolaż" src="https://github.com/user-attachments/assets/4a8fd38f-a742-4071-b079-446763631274" />
+
+
 ## Explore the Project
 
 The project is organized into three complementary analytical modules, each covering a different stage of the Business Intelligence workflow.
