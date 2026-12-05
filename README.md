@@ -87,6 +87,15 @@ Designed an analytical data model and developed 20 DAX measures to support KPI c
 
 Designed an interactive four-page Power BI report providing insights into sales performance, revenue growth, KPI attainment, customer retention, and business trends.
 
+## Technologies Used
+
+- **Database:** Microsoft SQL Server, T-SQL
+- **Data Analysis:** SQL, Excel
+- **Data Preparation:** Power Query
+- **Data Modeling:** Power Pivot, Power BI
+- **Data Visualization & Reporting:** Power BI
+- **Calculations:** DAX
+- **Version Control:** Git, GitHub
 
 ## Key Business Insights
 
