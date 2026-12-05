@@ -122,14 +122,14 @@ The solution combines three complementary analytical environments:
 
 ## Data Model & Architecture
 
-The relational database consists of 11 tables: four fact tables and seven dimension tables. The fact tables — `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` — represent distinct business processes, each capturing data at its respective level of granularity. The seven dimension tables provide descriptive context for analyzing these processes across relevant business entities and attributes.
+The relational database consists of 11 tables: four fact tables and seven dimension tables. The fact tables capture the company's core business processes, while the dimension tables provide descriptive context for analyzing them across relevant business entities and attributes.
 
 <img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4db19fbd-25ff-44c1-a7fc-c6747c3fcf0d" />
 
 
 ### Key Modeling Highlights
 
-- **Fact Tables:** `FactSales`, `FactTargets`, `FactSubscription`, and `FactRenewalOpportunities` represent distinct business processes, each capturing data at its respective level of granularity.
+- **Fact Tables:** FactSales (sales transactions and revenue), FactTargets (monthly sales targets), FactSubscription (active and historical subscriptions), and FactRenewalOpportunities (subscription renewal opportunities).
 
 - **Conformed Dimensions:** Shared dimensions support consistent filtering and integrated analysis across related business processes. The model includes seven dimension tables: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, and `DimPropertyType`.
 
