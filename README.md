@@ -87,7 +87,9 @@ Designed an analytical data model and developed 20 DAX measures to support KPI c
 
 Designed an interactive four-page Power BI report providing insights into sales performance, revenue growth, KPI attainment, customer retention, and business trends.
 
+## Key Business Insights
 
+For detailed analyses, findings, and interactive reporting, explore the [Excel](./Excel/) and [Power BI](./Power%20BI/) modules.
 
 ## Solution Architecture & BI Workflow
 
