@@ -131,3 +131,11 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 - **Relationship Design:** Most relationships follow a one-to-many cardinality with single-direction filtering. An inactive one-to-one relationship between `DimProducts` and `DimTeams` is retained to avoid competing filter paths. Team-level analysis is handled through the active relationship path between `DimSalesRep` and `DimTeams`.
 
 - **Inactive Date Relationships:** Inactive relationships between `DimCalendar` and `FactRenewalOpportunities` (via `DueDate`) and between `DimCalendar` and `FactSubscription` (via `EndDate`) provide alternative date-filtering paths for specific analytical scenarios.
+
+## Project Scope & Data Disclaimer
+
+The primary reporting period covers 2022–2024. Data from 2021 are retained solely to provide historical context for subscription renewal analysis in 2022 and are excluded from standard business performance reporting.
+
+Tarry Company Analytics is an entirely fictional portfolio project. The business model, organizational structure, database schema, and synthetic dataset were independently designed and created specifically for this project.
+
+No real company, customer, employee, or transaction data were used.
