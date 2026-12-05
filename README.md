@@ -151,7 +151,7 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 
 - **Dimension Tables:** The model includes seven dimension tables: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, and `DimPropertyType`. Shared dimensions enable consistent filtering and integrated analysis across the relevant business processes.
 
-- **Relationship Design:** Most relationships follow a one-to-many cardinality with single-direction filtering. An inactive one-to-one relationship between `DimProducts` and `DimTeams` is retained to avoid competing filter paths. Team-level analysis is handled through the active relationship path between `DimSalesRep` and `DimTeams`.
+- **Relationship Design:** Most relationships follow a one-to-many cardinality with single-direction filtering. An inactive one-to-one bidirectional relationship between `DimProducts` and `DimTeams` is retained to avoid competing filter paths. Team-level analysis is handled through the active relationship path between `DimSalesRep` and `DimTeams`.
 
 - **Inactive Date Relationships:** Inactive relationships between `DimCalendar` and `FactRenewalOpportunities` (via `DueDate`) and between `DimCalendar` and `FactSubscription` (via `EndDate`) provide alternative date-filtering paths for specific analytical scenarios.
 
