@@ -12,7 +12,8 @@ The project reflects my professional experience in business analysis, sales oper
 
 The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
-<img width="1600" height="754" alt="kolaż" src="https://github.com/user-attachments/assets/4a8fd38f-a742-4071-b079-446763631274" />
+<img width="1600" height="754" alt="Power BI report preview" src="https://github.com/user-attachments/assets/9c2e8958-f618-4e15-8958-3949d992bedc" />
+
 
 
 ## Explore the Project
@@ -61,7 +62,7 @@ The key analytical objectives include:
 
 ### 1. End-to-End BI Solution
 
-Designed and developed an end-to-end Business Intelligence solution covering the entire analytical lifecycle, from business requirements and database design to data preparation, analytical modeling, reporting, and business insights.
+Delivered an end-to-end BI solution integrating database development, SQL analysis, Excel-based data exploration, and Power BI reporting.
 
 ### 2. Custom Business Model & Synthetic Dataset
 
@@ -73,7 +74,7 @@ Designed a relational SQL Server database consisting of 11 interconnected tables
 
 ### 4. SQL Development & Business Analysis
 
-Developed 9 reusable SQL views and 4 analytical business queries to support customer retention analysis, sales performance monitoring, and revenue reporting using T-SQL, CTEs, window functions, and multi-table joins.
+Developed 9 reusable SQL views and 4 analytical business queries using T-SQL, CTEs, window functions, and multi-table joins.
 
 ### 5. Excel Data Preparation & Analysis
 
@@ -89,12 +90,10 @@ Designed an interactive four-page Power BI report providing insights into sales 
 
 ## Technologies Used
 
-- **Database:** Microsoft SQL Server, T-SQL
-- **Data Analysis:** SQL, Excel
-- **Data Preparation:** Power Query
+- **Database & Querying:** Microsoft SQL Server, T-SQL
+- **Data Preparation & Analysis:** Excel, Power Query, PivotTables
 - **Data Modeling:** Power Pivot, Power BI
-- **Data Visualization & Reporting:** Power BI
-- **Calculations:** DAX
+- **Business Intelligence & Calculations:** Power BI, DAX
 - **Version Control:** Git, GitHub
 
 ## Key Business Insights
@@ -150,7 +149,7 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 
 - **Fact Tables:** `FactSales` (sales transactions and revenue), `FactTargets` (monthly sales targets), `FactSubscription` (active and historical subscriptions), and `FactRenewalOpportunities` (subscription renewal opportunities).
 
-- **Conformed Dimensions:** Shared dimensions support consistent filtering and integrated analysis across related business processes. The model includes seven dimension tables: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, and `DimPropertyType`.
+- **Dimension Tables:** The model includes seven dimension tables: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, and `DimPropertyType`. Shared dimensions enable consistent filtering and integrated analysis across the relevant business processes.
 
 - **Relationship Design:** Most relationships follow a one-to-many cardinality with single-direction filtering. An inactive one-to-one relationship between `DimProducts` and `DimTeams` is retained to avoid competing filter paths. Team-level analysis is handled through the active relationship path between `DimSalesRep` and `DimTeams`.
 
@@ -158,9 +157,9 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 
 ## Intellectual Property & Project Access
 
-To protect the intellectual property of this original business concept and custom-designed dataset, the underlying database and Power BI `.pbix` source file are not publicly included in this repository.
+Tarry Company Analytics is an independently designed and developed portfolio project. To protect its original business concept, custom-designed synthetic dataset, data model, and report implementation, the complete SQL Server database and Power BI `.pbix` source file are not publicly shared.
 
-The project implementation is documented across the repository modules, including SQL scripts, DAX measures, data model diagrams, and report screenshots.
+The repository provides documentation and selected implementation materials for review, including SQL scripts, DAX measures, data model diagrams, and report screenshots.
 
 An interactive walkthrough of the Power BI report can be arranged upon request during the recruitment process.
 
