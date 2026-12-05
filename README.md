@@ -112,14 +112,6 @@ flowchart TD
     E --> F["Interactive Reporting<br/>Business Insights"]
 ``` 
 
-### Analytical Components
-
-The solution combines three complementary analytical environments:
-
-- **SQL Server** – relational data storage, database structure, reusable views, and business-oriented analytical queries.
-- **Excel** – data preparation, Power Query transformations, Power Pivot modeling, and ad hoc business analysis.
-- **Power BI** – analytical data modeling, DAX calculations, interactive reporting, and business performance monitoring.
-
 ## Data Model & Architecture
 
 The relational database consists of 11 tables: four fact tables and seven dimension tables. The fact tables capture the company's core business processes, while the dimension tables provide descriptive context for analyzing them across relevant business entities and attributes.
