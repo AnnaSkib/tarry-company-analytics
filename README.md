@@ -142,7 +142,8 @@ flowchart TD
 
 The relational database consists of 11 tables: four fact tables and seven dimension tables. The fact tables capture the company's core business processes, while the dimension tables provide descriptive context for analyzing them across relevant business entities and attributes.
 
-<img width="1891" height="791" alt="Excel_Data_Model" src="https://github.com/user-attachments/assets/4db19fbd-25ff-44c1-a7fc-c6747c3fcf0d" />
+<img width="1891" height="791" alt="Tarry Company Database Schema" src="https://github.com/user-attachments/assets/408830e3-9209-40a6-a21f-48cd1c9576fd" />
+
 
 
 ### Key Modeling Highlights
