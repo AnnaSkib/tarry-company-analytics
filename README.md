@@ -12,7 +12,7 @@ The project reflects my professional experience in business analysis, sales oper
 
 The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
-## Analytical Components & Documentation
+## Explore the Project
 
 The project is organized into three complementary analytical modules, each covering a different stage of the Business Intelligence workflow.
 
