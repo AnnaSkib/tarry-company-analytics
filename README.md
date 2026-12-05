@@ -129,7 +129,7 @@ The relational database consists of 11 tables: four fact tables and seven dimens
 
 ### Key Modeling Highlights
 
-- **Fact Tables:** FactSales (sales transactions and revenue), FactTargets (monthly sales targets), FactSubscription (active and historical subscriptions), and FactRenewalOpportunities (subscription renewal opportunities).
+- **Fact Tables:** `FactSales` (sales transactions and revenue), `FactTargets` (monthly sales targets), `FactSubscription` (active and historical subscriptions), and `FactRenewalOpportunities` (subscription renewal opportunities).
 
 - **Conformed Dimensions:** Shared dimensions support consistent filtering and integrated analysis across related business processes. The model includes seven dimension tables: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion`, and `DimPropertyType`.
 
