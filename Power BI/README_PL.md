@@ -29,7 +29,7 @@ Większość relacji ma kardynalność jeden-do-wielu (1:*), z jednokierunkowym 
 
 Model zawiera również nieaktywne relacje, które umożliwiają alternatywną analizę danych według dat oraz obsługę określonych scenariuszy biznesowych:
 
-**DueDate – FactRenewalOpportunities:** Nieaktywna relacja z DimCalendar, aktywowana w DAX za pomocą USERELATIONSHIP w celu analizy szans na odnowienie subskrypcji według terminów ich realizacji.
+**DueDate – FactRenewalOpportunities:** Nieaktywna relacja z DimCalendar, aktywowana w DAX za pomocą USERELATIONSHIP w celu analizy szans na odnowienie subskrypcji według daty, na którą przypada odnowienie.
 
 **EndDate – FactSubscription:** Nieaktywna relacja z DimCalendar, zachowana w modelu jako alternatywna ścieżka filtrowania dat, umożliwiająca analizę subskrypcji na podstawie dat ich zakończenia.
 
