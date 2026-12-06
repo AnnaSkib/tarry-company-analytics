@@ -34,7 +34,7 @@ Relacje między tabelami oparto na kluczach zdefiniowanych w bazie danych. Ich p
 
 ## 4. Kolumna obliczeniowa
 
-W tabeli `FactSales` w Excelu dodano kolumnę obliczeniową NetSales, wykorzystując odwołania strukturalne:
+W tabeli `FactSales` w Excelu dodano kolumnę obliczeniową `NetSales`, wykorzystując odwołania strukturalne:
 
 ```excel
 =[@Quantity]*[@UnitPrice]*(1-[@Discount])
