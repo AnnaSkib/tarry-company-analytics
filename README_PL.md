@@ -153,7 +153,7 @@ flowchart TD
 
 Relacyjna baza danych składa się z 11 tabel: czterech tabel faktów i siedmiu tabel wymiarów. Tabele faktów odwzorowują kluczowe procesy biznesowe firmy, natomiast tabele wymiarów dostarczają kontekstu opisowego umożliwiającego analizę danych według odpowiednich obiektów biznesowych i ich atrybutów.
 
-![Schemat bazy danych Tarry Company](LINK_DO_DIAGRAMU)
+<img width="1891" height="791" alt="Tarry Company Database Schema" src="https://github.com/user-attachments/assets/408830e3-9209-40a6-a21f-48cd1c9576fd" />
 
 ### Najważniejsze elementy modelowania danych
 
