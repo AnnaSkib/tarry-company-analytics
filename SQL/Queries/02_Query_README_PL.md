@@ -25,6 +25,8 @@ Celem analizy było porównanie wyników handlowców w okresie 2022–2024 pod k
 * **Rabaty:** Średni poziom udzielanych rabatów nie wykazuje jednoznacznej zależności z realizacją targetów. Przykładowo Natalia, liderka Add-on Sales, miała wyższy średni rabat niż część pozostałych handlowców. Podobnie Wojciech, osiągający najsłabszy wynik w Customer Retention, udzielał rabatów na poziomie zbliżonym do pozostałych członków zespołu. Na podstawie tych danych nie można stwierdzić, że wyższe rabaty przekładają się na lepsze lub gorsze wyniki sprzedażowe.
 
 ## Insight biznesowy
-Porównanie wyników handlowców we wszystkich trzech zespołach pokazuje powtarzającą się zależność: osoby osiągające najlepsze wyniki realizują większą liczbę transakcji niż handlowcy z najsłabszymi rezultatami. Jednocześnie średnia wartość pojedynczej transakcji jest w obrębie każdego zespołu bardzo zbliżona, a w przypadku Add-on Sales nawet nieco wyższa u najsłabszego handlowca.
+Porównanie wyników handlowców we wszystkich trzech zespołach pokazuje powtarzającą się zależność: osoby osiągające najlepsze wyniki realizują większą liczbę transakcji niż handlowcy z najsłabszymi rezultatami. W zespołach Customer Retention i Subscription Sales średnie wartości transakcji są bardzo zbliżone, natomiast w Add-on Sales występuje większe zróżnicowanie.
+
 W analizowanych danych większy wolumen transakcji wyraźnie współwystępuje z wyższą sprzedażą netto i lepszą realizacją targetów. Nie zaobserwowano natomiast jednoznacznego związku pomiędzy wysokością średniego rabatu a osiąganymi wynikami.
-Z perspektywy zarządczej warto przeanalizować, co pozwala najlepszym handlowcom utrzymywać wyższy wolumen transakcji. Zidentyfikowanie tych czynników mogłoby pomóc w opracowaniu działań zwiększających efektywność pozostałych członków zespołów.
+
+Z perspektywy zarządczej warto przeanalizować, jakie praktyki lub czynniki mogą być związane z wyższym wolumenem transakcji. Zidentyfikowanie tych czynników mogłoby pomóc w opracowaniu działań zwiększających efektywność pozostałych członków zespołów.
