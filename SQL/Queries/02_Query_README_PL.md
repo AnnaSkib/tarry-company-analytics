@@ -26,5 +26,5 @@ Celem analizy było porównanie wyników handlowców w okresie 2022–2024 pod k
 
 ## Insight biznesowy
 Porównanie wyników handlowców we wszystkich trzech zespołach pokazuje powtarzającą się zależność: osoby osiągające najlepsze wyniki realizują większą liczbę transakcji niż handlowcy z najsłabszymi rezultatami. Jednocześnie średnia wartość pojedynczej transakcji jest w obrębie każdego zespołu bardzo zbliżona, a w przypadku Add-on Sales nawet nieco wyższa u najsłabszego handlowca.
-W analizowanych danych większy wolumen transakcji jest istotnym czynnikiem różnicującym wyniki sprzedażowe i regularność realizacji targetów. Nie zaobserwowano natomiast jednoznacznego związku pomiędzy wysokością średniego rabatu a osiąganymi wynikami.
+W analizowanych danych większy wolumen transakcji wyraźnie współwystępuje z wyższą sprzedażą netto i lepszą realizacją targetów. Nie zaobserwowano natomiast jednoznacznego związku pomiędzy wysokością średniego rabatu a osiąganymi wynikami.
 Z perspektywy zarządczej warto przeanalizować, co pozwala najlepszym handlowcom utrzymywać wyższy wolumen transakcji. Zidentyfikowanie tych czynników mogłoby pomóc w opracowaniu działań zwiększających efektywność pozostałych członków zespołów.
