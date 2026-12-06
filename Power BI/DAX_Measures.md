@@ -45,8 +45,7 @@ Total Discount =
 
 ### Avg Discount %
 
-Calculates the average discount rate based on the difference between
-gross and net sales.
+Calculates the overall discount rate as the ratio of total discounts to gross sales.
 
 ```
 Avg Discount % =
