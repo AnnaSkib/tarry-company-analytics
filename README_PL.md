@@ -1,111 +1,181 @@
 # Tarry Company Analytics
 
-🌐 **Język:** <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> **Polski** | <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> <a href="./README.md">English</a>
+🌐 **Język:** [English](./README.md) | **Polski**
 
 ## Opis projektu
 
-Tarry Company Analytics to kompleksowy projekt Business Intelligence, zaprojektowany i zrealizowany od podstaw w celu odwzorowania środowiska analitycznego fikcyjnej platformy rezerwacyjnej oferującej różne strumienie przychodów.
+**Tarry Company Analytics** to kompleksowy projekt Business Intelligence, zaprojektowany i opracowany od podstaw w celu odwzorowania środowiska analitycznego fikcyjnej platformy marketplace z branży noclegowej, prowadzącej działalność w oparciu o wiele źródeł przychodów.
 
-W przeciwieństwie do projektów portfolio opartych na ogólnodostępnych zbiorach danych, Tarry Company Analytics bazuje na autorskim koncepcie biznesowym i specjalnie zaprojektowanym zbiorze danych syntetycznych. Model biznesowy, architektura bazy danych, wymagania analityczne oraz dane źródłowe zostały stworzone na potrzeby tego projektu.
+W przeciwieństwie do projektów portfolio opartych na publicznie dostępnych zbiorach danych, Tarry Company Analytics bazuje na autorskiej koncepcji biznesowej i specjalnie zaprojektowanym syntetycznym zbiorze danych. Model biznesowy, architektura bazy danych, wymagania analityczne oraz dane źródłowe zostały stworzone specjalnie na potrzeby tego projektu.
 
-Projekt odzwierciedla moje doświadczenie zawodowe w analizie biznesowej, operacjach sprzedażowych, zarządzaniu klientami, monitorowaniu wyników oraz raportowaniu KPI. Obszary te wpłynęły na opracowane scenariusze biznesowe, wymagania analityczne i logikę raportowania zastosowaną w całym projekcie.
+Projekt odzwierciedla moje doświadczenie zawodowe w obszarach analizy biznesowej, operacji sprzedażowych, zarządzania klientami, monitorowania wyników oraz raportowania KPI. Obszary te stanowiły podstawę do opracowania scenariuszy biznesowych, wymagań analitycznych i logiki raportowania zastosowanej w całym projekcie.
 
-Projekt obejmuje cały proces Business Intelligence – od definiowania wymagań biznesowych i projektowania relacyjnej bazy danych, przez transformację danych i modelowanie analityczne, po analizy biznesowe i interaktywne raportowanie.
+Projekt obejmuje cały proces Business Intelligence — od definiowania wymagań biznesowych i projektowania relacyjnej bazy danych, przez transformację danych, modelowanie analityczne i analizę biznesową, aż po interaktywne raportowanie.
+
+![Podgląd raportu Power BI](LINK_DO_OBRAZU)
+
+## Poznaj projekt
+
+Projekt został podzielony na trzy uzupełniające się moduły analityczne, z których każdy obejmuje inny etap procesu Business Intelligence.
+
+- **SQL – Projektowanie bazy danych i analiza:** projektowanie relacyjnej bazy danych, widoki SQL oraz zapytania analityczne ukierunkowane na potrzeby biznesowe. [Zobacz moduł SQL](./SQL/)
+
+- **Excel – Przygotowanie danych i analiza biznesowa:** transformacje danych w Power Query, modelowanie danych w Power Pivot oraz analizy oparte na tabelach przestawnych. [Zobacz moduł Excel](./Excel/)
+
+- **Power BI – Modelowanie danych i raportowanie:** modelowanie analityczne, miary DAX, interaktywne raportowanie i analiza wyników biznesowych. [Zobacz moduł Power BI](./Power%20BI/)
 
 ## Kontekst biznesowy i cele analityczne
 
 ### Kontekst biznesowy
 
-Tarry Company to fikcyjna platforma działająca na rynku noclegowym, która publikuje i promuje oferty obiektów noclegowych w imieniu ich właścicieli.
+**Tarry Company** to fikcyjna platforma marketplace z branży noclegowej, która publikuje i promuje oferty obiektów noclegowych w imieniu ich właścicieli.
 
 ### Źródła przychodów
 
 Model biznesowy firmy opiera się na dwóch źródłach przychodów:
 
-- **Subskrypcje roczne** – właściciele obiektów noclegowych uiszczają roczną opłatę za publikowanie swoich obiektów na platformie.
-- **Dodatkowe usługi promowania ofert** – w trakcie trwania subskrypcji właściciele mogą dokupić dodatkowe punkty promocyjne, które zwiększają widoczność i pozycję ich obiektów na liście ofert.
+- **Subskrypcje roczne** – właściciele obiektów noclegowych uiszczają roczną opłatę za publikację swoich obiektów na platformie.
+
+- **Dodatkowe usługi promowania ofert** – w trakcie trwania subskrypcji właściciele mogą kupować dodatkowe punkty promocyjne, które zwiększają widoczność i pozycję ich ofert.
 
 ### Zespoły sprzedażowe
 
-Działalność sprzedażowa firmy jest zorganizowana w ramach trzech wyspecjalizowanych zespołów, z których każdy odpowiada za odrębny obszar działalności:
+Działalność sprzedażowa firmy jest zorganizowana w trzy wyspecjalizowane zespoły, z których każdy odpowiada za odrębny obszar działalności:
 
 - **Subscription Sales** – odpowiada za pozyskiwanie nowych klientów i sprzedaż rocznych subskrypcji.
-- **Customer Retention** – odpowiada za przedłużanie subskrypcji i utrzymanie klientów.
-- **Add-on Sales** – odpowiada za sprzedaż dodatkowych punktów promocyjnych.
+
+- **Customer Retention** – odpowiada za odnawianie subskrypcji i utrzymanie klientów.
+
+- **Add-on Sales** – odpowiada za sprzedaż dodatkowych punktów promocyjnych dla ofert noclegowych.
 
 ### Cele analityczne
 
-Projekt koncentruje się na dostarczaniu wsparcia analitycznego w zakresie monitorowania wyników sprzedaży i podejmowania decyzji biznesowych dotyczących głównych źródeł przychodów oraz działalności sprzedażowej firmy.
+Projekt koncentruje się na zapewnieniu wsparcia analitycznego w monitorowaniu wyników sprzedaży i podejmowaniu decyzji biznesowych w ramach głównych źródeł przychodów oraz procesów sprzedażowych firmy.
 
 Główne cele analityczne obejmują:
 
-- Monitorowanie wyników przychodowych ze sprzedaży subskrypcji i dodatkowych usług promocyjnych.
-- Ocenę realizacji celów sprzedażowych na poziomie firmy, zespołów i poszczególnych handlowców.
-- Analizę aktywności klientów, struktury przychodów oraz wyników w podziale na segmenty obiektów i regiony.
+- Monitorowanie wyników przychodowych z tytułu sprzedaży subskrypcji i dodatkowych usług promocyjnych.
+- Ocenę realizacji celów sprzedażowych na poziomie całej firmy, zespołów oraz poszczególnych przedstawicieli handlowych.
+- Analizę aktywności klientów, udziału w przychodach oraz wyników poszczególnych segmentów obiektów i regionów.
 - Identyfikację trendów sprzedażowych, wzorców sezonowości i zmian w liczbie transakcji.
-- Monitorowanie odnowień subskrypcji, utrzymania klientów i wyników konwersji.
+- Monitorowanie odnowień subskrypcji, utrzymania klientów oraz współczynników konwersji.
 - Porównywanie wyników zespołów sprzedażowych i poszczególnych handlowców w celu identyfikacji różnic oraz obszarów wymagających uwagi.
 
 ## Najważniejsze elementy projektu
 
 ### 1. Kompleksowe rozwiązanie Business Intelligence
 
-Samodzielnie zaprojektowałam i opracowałam kompleksowe rozwiązanie Business Intelligence obejmujące cały cykl analityczny – od określenia wymagań biznesowych i zaprojektowania bazy danych, przez przygotowanie danych i modelowanie analityczne, aż po raportowanie i formułowanie wniosków biznesowych.
+Zaprojektowałam i opracowałam kompleksowe rozwiązanie Business Intelligence obejmujące cały cykl życia procesu analitycznego — od definiowania wymagań biznesowych i projektowania bazy danych, przez przygotowanie danych i modelowanie analityczne, aż po raportowanie i formułowanie wniosków biznesowych.
 
 ### 2. Autorski model biznesowy i syntetyczny zbiór danych
 
-Stworzyłam autorski model biznesowy fikcyjnej platformy noclegowej oraz zaprojektowany na potrzeby projektu syntetyczny zbiór danych odzwierciedlający różne procesy biznesowe, w tym sprzedaż rocznych subskrypcji, utrzymanie klientów oraz dodatkowe usługi promowania ofert.
+Stworzyłam autorski model biznesowy fikcyjnej platformy marketplace z branży noclegowej oraz specjalnie zaprojektowany syntetyczny zbiór danych odwzorowujący wiele procesów biznesowych, w tym sprzedaż rocznych subskrypcji, utrzymanie klientów oraz dodatkowe usługi promowania ofert.
 
 ### 3. Projektowanie relacyjnej bazy danych i modelowanie danych
 
-Zaprojektowałam relacyjną bazę danych w SQL Server, składającą się z 11 powiązanych tabel, w tym 4 tabel faktów i 7 tabel wymiarów, z kluczami głównymi i obcymi oraz relacjami wspierającymi różne procesy biznesowe.
+Zaprojektowałam relacyjną bazę danych w SQL Server, składającą się z 11 powiązanych tabel, w tym 4 tabel faktów i 7 tabel wymiarów, z ograniczeniami kluczy głównych i obcych oraz relacjami wspierającymi wiele procesów biznesowych.
 
-### 4. Programowanie w SQL i analizy biznesowe
+### 4. SQL – tworzenie zapytań i analiza biznesowa
 
-Opracowałam 9 wielokrotnego użytku widoków SQL oraz 4 zapytania analityczne wspierające analizę utrzymania klientów, monitorowanie wyników sprzedaży i raportowanie przychodów. Wykorzystałam T-SQL, wyrażenia CTE, funkcje okna oraz złączenia wielu tabel.
+Opracowałam 9 wielokrotnego użytku widoków SQL oraz 4 zapytania analityczne ukierunkowane na potrzeby biznesowe, wykorzystując T-SQL, wyrażenia CTE, funkcje okienkowe i złączenia wielu tabel.
 
-### 5. Przygotowanie danych i analizy biznesowe w Excelu
+### 5. Excel – przygotowanie danych i analiza
 
-Przeprowadziłam analizy ad hoc w celu identyfikacji trendów sprzedażowych, porównania wyników regionalnych oraz oceny efektywności poszczególnych handlowców.
+Zbudowałam model analityczny w Excelu, wykorzystując Power Query do transformacji danych oraz Power Pivot do modelowania relacyjnego. Przygotowałam 3 analizy oparte na tabelach przestawnych, obejmujące miesięczne trendy sprzedażowe, wyniki regionalne oraz wyniki poszczególnych przedstawicieli handlowych.
 
-### 6. Modelowanie danych i DAX w Power BI
+### 6. Power BI – modelowanie danych i DAX
 
-Zaprojektowałam model danych na potrzeby analiz oraz opracowałam 20 miar DAX wspierających obliczanie wskaźników KPI, monitorowanie wyników sprzedaży, analizę realizacji celów oraz wielowymiarową analizę biznesową.
+Zaprojektowałam model analityczny i opracowałam 20 miar DAX wspierających obliczanie KPI, monitorowanie wyników sprzedaży, analizę realizacji celów oraz wielowymiarową analizę biznesową.
 
 ### 7. Interaktywne raportowanie i wnioski biznesowe
 
-Zaprojektowałam interaktywny raport Power BI składający się z czterech stron, dostarczający wniosków dotyczących wyników sprzedaży, wzrostu przychodów, realizacji celów KPI, utrzymania klientów oraz trendów biznesowych.
+Zaprojektowałam czterostronicowy interaktywny raport Power BI, dostarczający informacji na temat wyników sprzedaży, wzrostu przychodów, realizacji KPI, utrzymania klientów i trendów biznesowych.
 
-## Architektura rozwiązania i przepływ pracy BI
+## Wykorzystane technologie
 
-Projekt Tarry Company Analytics realizuje kompleksowy proces Business Intelligence, łącząc przygotowanie danych, budowę relacyjnej bazy danych, analitykę oraz raportowanie biznesowe.
+- **Baza danych i zapytania:** Microsoft SQL Server, T-SQL
+- **Przygotowanie i analiza danych:** Excel, Power Query, tabele przestawne
+- **Modelowanie danych:** Power Pivot, Power BI
+- **Business Intelligence i obliczenia:** Power BI, DAX
+- **Kontrola wersji:** Git, GitHub
 
-Rozwiązanie opiera się na SQL Server jako centralnym źródle danych, natomiast Excel i Power BI pełnią odrębne funkcje analityczne.
+## Najważniejsze wnioski biznesowe
+
+### 1. Wartość klienta w poszczególnych segmentach obiektów
+
+Segment Apartments wygenerował najwyższą łączną wartość sprzedaży netto (7,84 mln PLN) i obsługiwał największą bazę klientów (984 klientów). Jednocześnie segment Resorts osiągnął o 16% wyższy średni przychód na klienta (9 249,95 PLN wobec 7 969,38 PLN), mimo że liczył zaledwie 231 klientów. Wskazuje to na możliwość zbadania czynników wpływających na wyższą wartość klienta w segmencie Resorts, takich jak częstotliwość transakcji, średnia wartość transakcji czy struktura produktów.
+
+### 2. Utrzymujące się braki w realizacji celów przychodowych zespołu Subscription Sales
+
+Zespół Subscription Sales nie osiągnął wyznaczonych celów przychodowych w żadnym z lat 2022–2024. Poziom realizacji celu poprawił się jedynie nieznacznie — z 98,02% do 98,47%. Powtarzająca się różnica wskazuje na obszar wymagający większej uwagi ze strony zarządzających. Dokładniejsza analiza procesu sprzedażowego i czynników wpływających na wyniki zespołu mogłaby pomóc zidentyfikować przyczyny tego niedoboru.
+
+### 3. Powtarzająca się sezonowość liczby transakcji
+
+Liczba transakcji konsekwentnie osiągała szczyt w lipcu, a następnie spadała do października. Spadek w okresie od lipca do października wyniósł 33,7% w 2022 roku, 37,0% w 2023 roku i 39,8% w 2024 roku, po czym następowało odbicie pod koniec roku. Ten powtarzający się wzorzec podkreśla znaczenie uwzględniania sezonowości przy ustalaniu miesięcznych celów, alokacji zasobów i planowaniu sprzedaży.
+
+*Bardziej szczegółowe analizy i wnioski można znaleźć w modułach [Excel](./Excel/) oraz [Power BI](./Power%20BI/).*
+
+## Architektura rozwiązania i przepływ danych BI
+
+Projekt Tarry Company Analytics opiera się na kompleksowym procesie Business Intelligence, łączącym przygotowanie danych, rozwój relacyjnej bazy danych, przetwarzanie analityczne i raportowanie biznesowe.
+
+Rozwiązanie bazuje na SQL Server jako centralnym źródle danych, natomiast Excel i Power BI pełnią funkcję odrębnych środowisk analitycznych.
 
 ### Przegląd architektury
 
 Proces realizacji projektu obejmuje następujące etapy:
 
-1. **Przygotowanie danych syntetycznych** – autorski zbiór danych syntetycznych został przygotowany w Excelu i wykorzystany jako podstawa do utworzenia relacyjnej bazy danych SQL Server.
-2. **Budowa bazy danych i analityka SQL** – dane zostały uporządkowane w relacyjnej bazie składającej się z tabel faktów i wymiarów. Utworzono widoki SQL i zapytania analityczne wspierające raportowanie oraz analizy biznesowe.
-3. **Analiza w Excelu** – dane z SQL Server zostały wykorzystane w odrębnym module analitycznym w Excelu, obejmującym transformacje Power Query, modelowanie danych w Power Pivot oraz analizy z wykorzystaniem tabel przestawnych.
+1. **Przygotowanie danych syntetycznych** – autorski syntetyczny zbiór danych został przygotowany w Excelu i wykorzystany jako podstawa do opracowania relacyjnej bazy danych SQL Server.
+
+2. **Projektowanie bazy danych i analizy SQL** – zbiór danych został uporządkowany w relacyjnej bazie danych składającej się z tabel faktów i wymiarów. Opracowano widoki SQL i zapytania analityczne wspierające raportowanie biznesowe i analizy.
+
+3. **Analiza w Excelu** – dane z SQL Server zostały wykorzystane w odrębnym module analitycznym Excel, obejmującym transformacje Power Query, modelowanie danych w Power Pivot oraz analizy biznesowe oparte na tabelach przestawnych.
+
 4. **Raportowanie w Power BI** – dane zostały zaimportowane bezpośrednio z SQL Server do Power BI, gdzie opracowano model analityczny, miary DAX, interaktywne raporty i wnioski biznesowe.
 
-### Przepływ pracy od początku do końca
+### Kompleksowy przepływ danych
 
 ```mermaid
 flowchart TD
-    A["Przygotowanie danych syntetycznych - Excel"] --> B["SQL Server - Relacyjna baza danych"]
-    B --> C["Widoki SQL i zapytania analityczne"]
-    B --> D["Analiza w Excelu - Power Query, Power Pivot, tabele przestawne"]
-    B --> E["Power BI - modelowanie danych i DAX"]
-    E --> F["Interaktywne raportowanie i wnioski biznesowe"]
+      A["Przygotowanie syntetycznego zbioru danych<br/>Excel"] --> B["SQL Server<br/>Relacyjna baza danych"]
+
+      B --> C["Widoki SQL i<br/>zapytania analityczne"]
+
+      B --> D["Analiza w Excelu<br/>Power Query · Power Pivot · Tabele przestawne"]
+
+      B --> E["Power BI<br/>Modelowanie danych i DAX"]
+
+      E --> F["Interaktywne raportowanie<br/>Wnioski biznesowe"]
 ```
 
-### Komponenty analityczne
+## Model i architektura danych
 
-Rozwiązanie łączy trzy uzupełniające się środowiska analityczne:
+Relacyjna baza danych składa się z 11 tabel: czterech tabel faktów i siedmiu tabel wymiarów. Tabele faktów odwzorowują kluczowe procesy biznesowe firmy, natomiast tabele wymiarów dostarczają kontekstu opisowego umożliwiającego analizę danych według odpowiednich obiektów biznesowych i ich atrybutów.
 
-- **SQL Server** – relacyjne przechowywanie danych, struktura bazy danych, wielokrotnego użytku widoki SQL oraz zapytania analityczne ukierunkowane na potrzeby biznesowe.
-- **Excel** – przygotowanie danych, transformacje Power Query, modelowanie w Power Pivot oraz doraźne analizy biznesowe.
-- **Power BI** – modelowanie danych analitycznych, obliczenia DAX, interaktywne raportowanie i monitorowanie wyników biznesowych.
+![Schemat bazy danych Tarry Company](LINK_DO_DIAGRAMU)
+
+### Najważniejsze elementy modelowania danych
+
+- **Tabele faktów:** `FactSales` (transakcje sprzedażowe i przychody), `FactTargets` (miesięczne cele sprzedażowe), `FactSubscription` (aktywne i historyczne subskrypcje) oraz `FactRenewalOpportunities` (możliwości odnowienia subskrypcji).
+
+- **Tabele wymiarów:** model obejmuje siedem tabel wymiarów: `DimCalendar`, `DimCustomer`, `DimSalesRep`, `DimProducts`, `DimTeams`, `DimRegion` i `DimPropertyType`. Współdzielone wymiary umożliwiają spójne filtrowanie i zintegrowaną analizę powiązanych procesów biznesowych.
+
+- **Projekt relacji:** większość relacji opiera się na kardynalności jeden-do-wielu z jednokierunkowym filtrowaniem. Nieaktywna, dwukierunkowa relacja jeden-do-jednego między `DimProducts` i `DimTeams` została zachowana, aby uniknąć konkurujących ścieżek filtrowania. Analiza na poziomie zespołów odbywa się za pośrednictwem aktywnej ścieżki relacji między `DimSalesRep` i `DimTeams`.
+
+- **Nieaktywne relacje dat:** nieaktywne relacje między `DimCalendar` i `FactRenewalOpportunities` (za pośrednictwem `DueDate`) oraz między `DimCalendar` i `FactSubscription` (za pośrednictwem `EndDate`) zapewniają alternatywne ścieżki filtrowania dat dla określonych scenariuszy analitycznych.
+
+## Własność intelektualna i dostęp do projektu
+
+Tarry Company Analytics jest autorskim projektem portfolio, zaprojektowanym i opracowanym samodzielnie. W celu ochrony oryginalnej koncepcji biznesowej, autorskiego syntetycznego zbioru danych, modelu danych i implementacji raportu kompletna baza danych SQL Server oraz źródłowy plik Power BI `.pbix` nie są udostępniane publicznie.
+
+Repozytorium zawiera dokumentację i wybrane materiały implementacyjne umożliwiające ocenę projektu, w tym skrypty SQL, miary DAX, diagramy modelu danych oraz zrzuty ekranu raportu.
+
+Interaktywną prezentację raportu Power BI można umówić na życzenie w trakcie procesu rekrutacyjnego.
+
+## Zakres projektu i zastrzeżenie dotyczące danych
+
+Podstawowy okres raportowania obejmuje lata 2022–2024. Dane z 2021 roku zostały zachowane wyłącznie w celu zapewnienia historycznego kontekstu do analizy odnowień subskrypcji w 2022 roku i są wyłączone ze standardowego raportowania wyników biznesowych.
+
+Tarry Company Analytics jest całkowicie fikcyjnym projektem portfolio. Model biznesowy, struktura organizacyjna, schemat bazy danych i syntetyczny zbiór danych zostały samodzielnie zaprojektowane i utworzone specjalnie na potrzeby tego projektu.
+
+W projekcie nie wykorzystano żadnych rzeczywistych danych dotyczących firm, klientów, pracowników ani transakcji.
