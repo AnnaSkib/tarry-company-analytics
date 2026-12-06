@@ -42,7 +42,7 @@ Total Discount =
 
 ### Avg Discount %
 
-Oblicza średni poziom rabatów na podstawie różnicy między sprzedażą brutto a sprzedażą netto.
+Oblicza łączny poziom rabatu jako stosunek wartości udzielonych rabatów do sprzedaży brutto.
 
 ```
 Avg Discount % =
