@@ -1,10 +1,10 @@
-# Excel Analysis – TarryCompany
+# Excel Analysis – Tarry Company
 
 🌐 **Język:** <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> **Polski** | <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> <a href="./README.md">English</a>
 
 ## 1. Cel i zakres
 
-Moduł Excel stanowi część projektu TarryCompany Analytics i koncentruje się na przygotowaniu danych, analizach ad hoc oraz identyfikowaniu trendów i zależności biznesowych.
+Moduł Excel stanowi część projektu TarryCompany Analytics i koncentruje się na przygotowaniu danych, analizach ad hoc oraz identyfikowaniu trendów i wzorców biznesowych.
 
 Wykorzystano Power Query, Power Pivot i tabele przestawne do pracy z wielotabelowym modelem danych, analizy wyników sprzedażowych oraz formułowania wniosków biznesowych.
 
@@ -21,7 +21,7 @@ W procesie przygotowania i analizy danych wykorzystano następujące narzędzia:
 W Power Query przygotowano dodatkowe zapytania wspierające analizy sprzedaży i realizacji celów:
 
 - **Sales_Monthly** – przygotowanie danych sprzedażowych za lata 2022–2024 oraz agregacja według handlowca, roku i miesiąca. Utworzono trzy wartości zagregowane: `TotalSales`, `TransactionsCount` i `TotalQuantity`.
-- **Sales_Target_Analysis** – połączenie danych z `FactTargets` i `Sales_Monthly` za pomocą operacji Left Outer Join, z wykorzystaniem identyfikatora handlowca, roku i miesiąca. Dopasowanie objęło wszystkie 540 wierszy tabeli `FactTargets`.
+- **Sales_Target_Analysis** – połączenie danych z `FactTargets` i `Sales_Monthly` za pomocą złączenia zewnętrznego lewostronnego (Left Outer Join), z wykorzystaniem identyfikatora handlowca, roku i miesiąca. Pomyślnie dopasowano wszystkie 540 wierszy tabeli `FactTargets`.
 
 ## 3. Model danych
 
