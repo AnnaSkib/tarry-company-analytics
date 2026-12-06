@@ -34,7 +34,7 @@ Relationships between tables are based on keys defined in the database. Their co
 
 ## 4. Calculated Column
 
-A calculated column named NetSales was added directly to the `FactSales` table in Excel using structured references:
+A calculated column named `NetSales` was added directly to the `FactSales` table in Excel using structured references:
 
 ```excel
 =[@Quantity]*[@UnitPrice]*(1-[@Discount])
