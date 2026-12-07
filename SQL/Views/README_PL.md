@@ -56,13 +56,13 @@ Widoki stanowią warstwę raportową projektu Tarry Company i zostały przygotow
 
 Na ich podstawie możliwe jest monitorowanie:
 
-- wyników sprzedażowych,
-- realizacji targetów sprzedażowych,
-- efektywności handlowców i zespołów,
-- wyników regionów sprzedażowych,
-- skuteczności odnowień subskrypcji,
-- wartości i segmentacji klientów,
-- wyników sprzedażowych produktów,
-- polityki rabatowej handlowców.
+- wyników sprzedażowych
+- realizacji targetów sprzedażowych
+- efektywności handlowców i zespołów
+- wyników regionów sprzedażowych
+- skuteczności odnowień subskrypcji
+- wartości i segmentacji klientów
+- wyników sprzedażowych produktów
+- polityki rabatowej handlowców
 
 Widoki mogą być wykorzystywane bezpośrednio w zapytaniach ad-hoc w SQL, do weryfikacji spójności danych (data reconciliation) lub jako wstępnie zagregowane źródła danych dla narzędzi raportowych.
