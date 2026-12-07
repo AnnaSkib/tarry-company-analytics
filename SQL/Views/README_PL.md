@@ -44,7 +44,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_Customer_Performance:** Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu w analizowanym okresie oraz segmentację klientów według wartości wygenerowanej sprzedaży netto.
 
-- **vw_Product_Performance:** Miesięczna analiza sprzedaży według produktów, obejmująca przychody brutto i netto, liczbę transakcji oraz średnią wartość transakcji.
+- **vw_Product_Performance:** Miesięczna analiza sprzedaży według produktów, obejmująca sprzedaż brutto i netto, liczbę transakcji oraz średnią wartość sprzedaży netto przypadającą na transakcję.
 
 - **vw_Renewal_Performance:**  Miesięczna analiza wyników odnowień subskrypcji według handlowców, obejmująca liczbę szans na odnowienie, liczbę skutecznych odnowień oraz współczynnik konwersji.
 
