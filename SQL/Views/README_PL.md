@@ -56,7 +56,7 @@ Widoki stanowią warstwę raportową projektu Tarry Company i zostały przygotow
 
 Na ich podstawie możliwe jest monitorowanie:
 
-- sprzedaży i przychodów,
+- wyników sprzedażowych,
 - realizacji targetów sprzedażowych,
 - efektywności handlowców i zespołów,
 - wyników regionów sprzedażowych,
