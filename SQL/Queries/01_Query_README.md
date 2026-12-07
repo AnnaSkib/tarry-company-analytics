@@ -1,4 +1,4 @@
-# Query 01_Revenue_Contribution_by_Customer_Segment
+# Query 01_Net_Sales_Contribution_by_Customer_Segment
 
 🌐 **Language:** <img src="https://github.com/user-attachments/assets/20c8de5a-86e4-4f0f-b4a0-1f41aa7fcd9d" width="18"> **English** | <img src="https://github.com/user-attachments/assets/f6734dc1-d69c-47cf-baf9-f92ef23d0369" width="18"> <a href="./01_Query_README_PL.md">Polski</a>
 
@@ -30,6 +30,6 @@ The objective of this analysis was to determine the contribution of each custome
 
 The results show that customer business value is heavily concentrated within a relatively small part of the customer base. The Strategic segment, despite representing only 3.19% of customers, generates as much as 30.38% of total net sales. Average net sales per customer in this group exceed PLN 74,000, making it significantly more valuable than the other segments.
 
-On the other hand, half of the customer base belongs to the Low Value segment, which contributes only 17.63% of total net sales. This demonstrates that a segment's size does not necessarily translate into a proportionate contribution to company revenue.
+On the other hand, half of the customer base belongs to the Low Value segment, which contributes only 17.63% of total net sales. This demonstrates that a segment's size does not necessarily translate into a proportionate contribution to company net sales.
 
 From a management perspective, the results highlight two key areas of focus: maintaining strong relationships with Strategic customers, who have a particularly significant impact on company performance, and identifying opportunities to increase sales value within the Low Value segment. The High Value segment should also be monitored as a group with a meaningful contribution to sales.
