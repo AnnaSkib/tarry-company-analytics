@@ -11,7 +11,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 - przygotowanie danych do analizy biznesowej
 - ograniczenie złożoności zapytań
 - zwiększenie czytelności i możliwości ponownego wykorzystania logiki SQL
-- stworzenie dwuwarstwowej architektury modularnej (w której widok `vw_Sales_Detailed` pełni rolę warstwy bazowej dla pozostałych widoków KPI)
+- stworzenie modularnej architektury warstwy widoków, w której `vw_Sales_Detailed` pełni rolę bazowego źródła danych dla wybranych widoków analitycznych i KPI
 
 
 
@@ -32,13 +32,13 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 ##  Opis widoków
 
-- **vw_Sales_Detailed:** Szczegółowy widok transakcyjny wzbogacony o informacje o produktach i zespołach sprzedażowych oraz obliczenia wartości sprzedaży.
-
+- **vw_Sales_Detailed:** Szczegółowy widok transakcyjny wzbogacony o informacje o produktach i zespołach sprzedażowych, obejmujący obliczone wartości sprzedaży brutto, kwoty rabatów oraz sprzedaży netto.
+  
 - **vw_Sales_By_Team_Monthly:** Miesięczna analiza sprzedaży według zespołów, obejmująca sprzedaż brutto i netto, liczbę transakcji oraz procentowy udział zespołu w miesięcznej sprzedaży netto.
   
 - **vw_Sales_By_Region_Monthly:** Miesięczna analiza sprzedaży według regionów, obejmująca sprzedaż brutto i netto, liczbę transakcji, liczbę unikalnych klientów oraz procentowy udział regionu w miesięcznej sprzedaży netto.
 
-- **vw_SalesRep_Performance:** Analiza rocznych wyników handlowców, obejmująca ranking w obrębie zespołu, średnią wartość transakcji oraz porównanie sprzedaży netto poszczególnych handlowców ze średnią sprzedażą netto zespołu.
+- **vw_SalesRep_Performance:** Analiza rocznych wyników handlowców, obejmująca ranking w obrębie zespołu, średnią wartość transakcji netto oraz porównanie sprzedaży netto poszczególnych handlowców ze średnią sprzedażą netto zespołu.
 
 - **vw_Target_Performance:** Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca sprzedaż netto, liczbę transakcji, porównanie rzeczywistej sprzedaży z miesięcznym targetem, odchylenie od targetu oraz procent jego realizacji.
 
@@ -48,7 +48,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_Renewal_Performance:**  Miesięczna analiza wyników odnowień subskrypcji w zespole Customer Retention, obejmująca liczbę szans na odnowienie, liczbę skutecznych odnowień oraz procentowy współczynnik konwersji, obliczany na podstawie terminu odnowienia.
 
-- **vw_Sales_Discount_Performance:** Miesięczna analiza rabatów według handlowców i zespołów, obejmująca liczbę transakcji, udział transakcji z rabatem, wartość udzielonych rabatów, sprzedaż brutto i netto, średni poziom rabatu oraz ranking handlowców w obrębie zespołu.
+- **vw_Sales_Discount_Performance:** Miesięczna analiza rabatów według handlowców i zespołów, obejmująca liczbę transakcji, udział transakcji z rabatem, wartość udzielonych rabatów, sprzedaż brutto i netto, średni poziom rabatu oraz ranking handlowców według średniego poziomu rabatu w obrębie zespołu.
 
 ##  Wykorzystanie
 
