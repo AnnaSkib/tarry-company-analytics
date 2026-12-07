@@ -42,7 +42,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_Target_Performance:** Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca porównanie rzeczywistej sprzedaży z założonym celem, odchylenie od targetu oraz procent jego realizacji.
 
-- **vw_Customer_Performance:** Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu oraz segmentację klientów według wartości wygenerowanej sprzedaży netto.
+- **vw_Customer_Performance:** Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu w analizowanym okresie oraz segmentację klientów według wartości wygenerowanej sprzedaży netto.
 
 - **vw_Product_Performance:** Miesięczna analiza sprzedaży według produktów, obejmująca przychody brutto i netto, liczbę transakcji oraz średnią wartość transakcji.
 
