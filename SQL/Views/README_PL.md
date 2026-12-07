@@ -46,7 +46,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_Product_Performance:** Miesięczna analiza sprzedaży według produktów, obejmująca sprzedaż brutto i netto, liczbę transakcji oraz średnią wartość sprzedaży netto przypadającą na transakcję.
 
-- **vw_Renewal_Performance:**  Miesięczna analiza wyników odnowień subskrypcji według handlowców, obejmująca liczbę szans na odnowienie, liczbę skutecznych odnowień oraz współczynnik konwersji.
+- **vw_Renewal_Performance:**  Miesięczna analiza wyników odnowień subskrypcji w zespole Customer Retention, obejmująca liczbę szans na odnowienie, liczbę skutecznych odnowień oraz procentowy współczynnik konwersji, obliczany na podstawie terminu odnowienia.
 
 - **vw_Sales_Discount_Performance:** Miesięczna analiza rabatów według handlowców i zespołów, obejmująca liczbę transakcji, udział transakcji z rabatem, wartość udzielonych rabatów, przychody brutto i netto, średni poziom rabatu oraz ranking handlowców w obrębie zespołu.
 
