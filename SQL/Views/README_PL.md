@@ -38,7 +38,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_Sales_By_Region_Monthly:** Miesięczna analiza sprzedaży według regionów, obejmująca przychody brutto i netto, liczbę transakcji, unikalnych klientów oraz procentowy udział regionu w miesięcznym przychodzie netto.
 
-- **vw_SalesRep_Performance:** Analiza rocznych wyników handlowców, obejmująca ranking w obrębie zespołu, średnią wartość transakcji oraz porównanie przychodów ze średnią zespołu.
+- **vw_SalesRep_Performance:** Analiza rocznych wyników handlowców, obejmująca ranking w obrębie zespołu, średnią wartość transakcji oraz porównanie sprzedaży poszczególnych handlowców ze średnią sprzedażą zespołu.
 
 - **vw_Target_Performance:** Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca porównanie rzeczywistej sprzedaży z założonym celem, odchylenie od targetu oraz procent jego realizacji.
 
