@@ -40,7 +40,7 @@ Widoki zostały utworzone jako warstwa analityczno-raportowa. Ich celem jest:
 
 - **vw_SalesRep_Performance:** Analiza rocznych wyników handlowców, obejmująca ranking w obrębie zespołu, średnią wartość transakcji oraz porównanie sprzedaży netto poszczególnych handlowców ze średnią sprzedażą netto zespołu.
 
-- **vw_Target_Performance:** Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca porównanie rzeczywistej sprzedaży z założonym celem, odchylenie od targetu oraz procent jego realizacji.
+- **vw_Target_Performance:** Miesięczna analiza realizacji targetów sprzedażowych przez handlowców, obejmująca sprzedaż netto, liczbę transakcji, porównanie rzeczywistej sprzedaży z miesięcznym targetem, odchylenie od targetu oraz procent jego realizacji.
 
 - **vw_Customer_Performance:** Analiza wartości klientów obejmująca łączną sprzedaż netto, liczbę transakcji, daty pierwszego i ostatniego zakupu w analizowanym okresie oraz segmentację klientów według wartości wygenerowanej sprzedaży netto.
 
