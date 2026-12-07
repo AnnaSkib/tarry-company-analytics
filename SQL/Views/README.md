@@ -28,23 +28,23 @@ The views were created as an analytical and reporting layer. Their purpose is to
 
 ## View Descriptions
 
-- **vw_Sales_Detailed:** A detailed transactional view enriched with product and sales team information, including calculated sales values.
+- **vw_Sales_Detailed:** A detailed transactional view enriched with product and sales team information, including calculated gross sales, discount amount, and net sales.
 
 - **vw_Sales_By_Team_Monthly:** A monthly sales analysis by team, including gross and net sales, transaction count, and each team's percentage contribution to monthly net sales.
 
 - **vw_Sales_By_Region_Monthly:** A monthly sales analysis by region, including gross and net sales, transaction count, unique customers, and each region's percentage contribution to monthly net sales.
 
-- **vw_SalesRep_Performance:** An annual sales performance analysis by sales representative, including team rankings, average transaction value, and a comparison of individual sales against the team average.
+- **vw_SalesRep_Performance:** An annual sales performance analysis by sales representative, including rankings within each team, average net transaction value, and a comparison of individual net sales against the team average net sales.
 
-- **vw_Target_Performance:** A monthly analysis of sales target achievement by sales representative, including a comparison of actual sales against targets, target variance, and target achievement percentage.
+- **vw_Target_Performance:** A monthly analysis of sales target achievement by sales representative, including net sales, transaction count, comparison of actual sales against monthly targets, target variance, and target achievement percentage.
 
-- **vw_Customer_Performance:** A customer value analysis including total net sales, transaction count, first and last purchase dates, and customer segmentation based on generated net sales.
+- **vw_Customer_Performance:** A customer value analysis including total net sales, transaction count, first and last purchase dates within the analyzed period, and customer segmentation based on generated net sales.
+  
+- **vw_Product_Performance:** A monthly sales analysis by product, including gross and net sales, transaction count, and average net sales per transaction.
+  
+- **vw_Renewal_Performance:** A monthly analysis of subscription renewal performance by sales representative within the Customer Retention team, including the number of renewal opportunities, successful renewals, and conversion rate calculated based on renewal due dates.
 
-- **vw_Product_Performance:** A monthly sales analysis by product, including gross and net sales, transaction count, and average transaction value.
-
-- **vw_Renewal_Performance:** A monthly analysis of subscription renewal performance by sales representative, including the number of renewal opportunities, successful renewals, and conversion rate.
-
-- **vw_Sales_Discount_Performance:** A monthly analysis of discounts by sales representative and team, including transaction count, percentage of discounted transactions, total discount amount, gross and net sales, average discount rate, and sales representative rankings within each team.
+- **vw_Sales_Discount_Performance:** A monthly analysis of discounts by sales representative and team, including transaction count, percentage of discounted transactions, total discount amount, gross and net sales, average discount rate, and sales representative rankings within each team based on average discount rate.
 
 ## Usage
 
@@ -52,7 +52,7 @@ The views form the reporting layer of the Tarry Company project and were designe
 
 They can be used to monitor:
 
-- sales and revenue
+- sales performance
 - sales target achievement
 - sales representative and team performance
 - sales region performance
