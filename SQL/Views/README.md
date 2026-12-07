@@ -55,7 +55,7 @@ They can be used to monitor:
 - sales performance
 - sales target achievement
 - sales representative and team performance
-- sales region performance
+- regional sales performance
 - subscription renewal effectiveness
 - customer value and segmentation
 - product sales performance
