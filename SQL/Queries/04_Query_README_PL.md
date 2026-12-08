@@ -9,8 +9,8 @@ Celem analizy było porównanie struktury klientów według typów nieruchomośc
 
 ## Zastosowane podejście
 
-* Agregacja liczby klientów oraz wartości sprzedaży netto według regionów i typów nieruchomości.
-* Obliczenie procentowego udziału każdego typu nieruchomości w bazie klientów danego regionu.
+* Agregacja liczby klientów dokonujących zakupów oraz wartości sprzedaży netto według regionów i typów nieruchomości.
+* Obliczenie procentowego udziału każdego typu nieruchomości wśród klientów dokonujących zakupów w danym regionie.
 * Obliczenie udziału poszczególnych typów nieruchomości w regionalnej sprzedaży netto.
 * Porównanie obu udziałów poprzez wskaźnik SalesShareGapPct, wyrażony w punktach procentowych.
 * Utworzenie rankingu typów nieruchomości według wartości sprzedaży netto w obrębie każdego regionu.
@@ -31,7 +31,7 @@ Celem analizy było porównanie struktury klientów według typów nieruchomośc
 
 ## Insight biznesowy
 
-Porównanie struktury klientów ze strukturą sprzedaży pokazuje, że liczebność danej grupy nie zawsze odzwierciedla jej znaczenie w wynikach regionalnych. Szczególnie wyraźnie widać to w przypadku apartamentów w województwie śląskim i warmińsko-mazurskim, domków w województwie opolskim oraz hoteli w województwie pomorskim. Grupy te generują nieproporcjonalnie wysoki udział w sprzedaży netto w stosunku do swojego udziału w bazie klientów.
+Porównanie struktury klientów ze strukturą sprzedaży pokazuje, że liczebność danej grupy nie zawsze odzwierciedla jej znaczenie w wynikach regionalnych. Szczególnie wyraźnie widać to w przypadku apartamentów w województwie śląskim i warmińsko-mazurskim, domków w województwie opolskim oraz hoteli w województwie pomorskim. Grupy te generują nieproporcjonalnie wysoki udział w sprzedaży netto w stosunku do swojego udziału wśród klientów dokonujących zakupów.
 
 Z perspektywy biznesowej wyniki mogą pomóc w identyfikacji typów nieruchomości, na których warto skoncentrować działania sprzedażowe w poszczególnych regionach. Wysoki udział w sprzedaży względem liczby klientów może wskazywać na grupy o szczególnym znaczeniu dla regionalnych wyników. Z kolei ujemna różnica udziałów może stanowić punkt wyjścia do dalszej analizy przyczyn niższego wkładu sprzedażowego.
 
