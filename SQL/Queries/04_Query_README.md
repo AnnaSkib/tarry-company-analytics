@@ -5,12 +5,12 @@
 
 ## Analysis Objective
 
-The objective of this analysis was to compare the customer distribution by property type with the net sales distribution across individual regions during the 2022–2024 period. The analysis aimed to identify property types whose share of regional net sales was higher or lower than their share of the regional customer base, as well as to identify the groups with the greatest contribution to sales performance.
+The objective of this analysis was to compare the distribution of customers who made at least one purchase during the 2022–2024 period, by property type, with the net sales distribution across individual regions. The analysis aimed to identify property types whose share of regional net sales was higher or lower than their share of purchasing customers, as well as to identify the groups with the greatest contribution to sales performance.
 
 ## Analytical Approach
 
-* Aggregation of customer counts and net sales by region and property type.
-* Calculation of each property type's percentage share of the regional customer base.
+* Aggregation of purchasing-customer counts and net sales by region and property type.
+* Calculation of each property type's percentage share of the regional purchasing-customer base.
 * Calculation of each property type's share of regional net sales.
 * Comparison of both shares using the SalesShareGapPct metric, expressed in percentage points.
 * Ranking of property types by net sales within each region.
@@ -31,7 +31,7 @@ The objective of this analysis was to compare the customer distribution by prope
 
 ## Business Insight
 
-Comparing customer distribution with sales distribution shows that the size of a customer group does not necessarily reflect its importance to regional sales performance. This is particularly evident for apartments in the Śląskie and Warmińsko-Mazurskie regions, cottages in the Opolskie region, and hotels in the Pomorskie region. These groups generate a disproportionately high share of net sales relative to their share of the customer base.
+Comparing customer distribution with sales distribution shows that the size of a customer group does not necessarily reflect its importance to regional sales performance. This is particularly evident for apartments in the Śląskie and Warmińsko-Mazurskie regions, cottages in the Opolskie region, and hotels in the Pomorskie region. These groups generate a disproportionately high share of net sales relative to their share of the purchasing-customer base.
 
 From a business perspective, the findings can help identify property types that may deserve greater focus in regional sales activities. A high sales share relative to customer share may indicate groups of particular importance to regional performance. Conversely, a negative gap may provide a starting point for further investigation into the reasons behind a lower sales contribution.
 
