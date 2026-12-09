@@ -86,6 +86,7 @@ Ponadto kilka miar wykorzystuje wcześniej zdefiniowane miary, co pozwala ponown
 
 Poniższe zrzuty ekranu przedstawiają układ i najważniejsze elementy każdej strony raportu. Bardziej szczegółowy wgląd w funkcje interaktywne, opcje filtrowania i działanie raportu zapewniają nagrania demonstracyjne dostępne w repozytorium.
 
+
 Ogólną prezentację struktury raportu i nawigacji między jego czterema stronami przedstawia nagranie [Dashboard Navigation demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Dashboard_navigation.md).
 
 ### 4.1 Przegląd sprzedaży
@@ -103,6 +104,8 @@ Interaktywne funkcje i opcje filtrowania dostępne na tej stronie przedstawia na
 Strona koncentruje się na ocenie wyników sprzedaży w odniesieniu do celów przychodowych. Zestawia rzeczywistą wartość Net Sales z założonymi celami, prezentując ogólny poziom ich realizacji i odchylenie od planu, miesięczne wyniki na tle celów oraz rezultaty poszczególnych przedstawicieli handlowych.
 
 Interaktywne wizualizacje umożliwiają ocenę realizacji celów przez przedstawicieli handlowych i zespoły. Dostępne są filtry według roku, miesiąca i przedstawiciela handlowego.
+
+Interaktywne funkcje i opcje filtrowania dostępne na tej stronie przedstawia nagranie [Revenue Targets Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Revenue_Targets_Demo.md).
 
 <img width="1630" height="733" alt="Revenue_Targets" src="https://github.com/user-attachments/assets/688972ce-fe9e-4790-97f6-d1a8277b9b8c" />
 
