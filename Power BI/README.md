@@ -112,6 +112,8 @@ Focuses on monitoring operational performance against transaction and conversion
 
 Interactive visualizations enable users to track monthly performance, analyze conversion gaps, and assess target realization across teams and individual sales representatives, with filtering by team, year, month, and sales representative.
 
+For a demonstration of the interactive features and filtering options on this page, see the [KPI Targets Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/KPI_Targets_Demo.md).
+
 <img width="1617" height="728" alt="KPI_Targets" src="https://github.com/user-attachments/assets/cc6d9913-6d60-488d-93d8-3c1860e66b0b" />
 
 ### 4.4 Customers
