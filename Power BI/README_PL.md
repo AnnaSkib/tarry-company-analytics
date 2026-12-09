@@ -94,6 +94,8 @@ Strona zapewnia całościowy obraz wyników sprzedaży w głównym okresie rapor
 
 Interaktywne wizualizacje umożliwiają analizę trendów sprzedaży w czasie i porównywanie wyników poszczególnych regionów. Dostępne są filtry według roku, miesiąca i regionu.
 
+Interaktywne funkcje i opcje filtrowania dostępne na tej stronie przedstawia nagranie [Sales Overview Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Sales_Overview_Demo.md).
+
 <img width="1660" height="740" alt="Sales_Overview" src="https://github.com/user-attachments/assets/258a4167-ef4a-46a7-b06f-648f50ddf85f" />
 
 ### 4.2 Cele przychodowe
