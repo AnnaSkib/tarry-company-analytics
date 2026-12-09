@@ -115,6 +115,8 @@ Strona koncentruje się na monitorowaniu wyników operacyjnych w odniesieniu do 
 
 Interaktywne wizualizacje umożliwiają monitorowanie wyników w ujęciu miesięcznym, analizę odchyleń konwersji od celu oraz ocenę stopnia realizacji celów przez zespoły i poszczególnych przedstawicieli handlowych. Dostępne są filtry według zespołu, roku, miesiąca i przedstawiciela handlowego.
 
+Interaktywne funkcje i opcje filtrowania dostępne na tej stronie przedstawia nagranie [KPI Targets Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/KPI_Targets_Demo.md).
+
 <img width="1617" height="728" alt="KPI_Targets" src="https://github.com/user-attachments/assets/cc6d9913-6d60-488d-93d8-3c1860e66b0b" />
 
 ### 4.4 Klienci
