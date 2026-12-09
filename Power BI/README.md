@@ -102,6 +102,8 @@ Focuses on evaluating sales performance against revenue targets. The page compar
 
 Interactive visualizations allow users to assess target achievement across sales representatives and teams, with filtering by year, month, and sales representative.
 
+For a demonstration of the interactive features and filtering options on this page, see the [Revenue Targets Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Revenue_Targets_Demo.md).
+
 <img width="1630" height="733" alt="Revenue_Targets" src="https://github.com/user-attachments/assets/688972ce-fe9e-4790-97f6-d1a8277b9b8c" />
 
 ### 4.3 KPI Targets
