@@ -92,6 +92,8 @@ Provides a consolidated overview of sales performance across the reporting perio
 
 Interactive visualizations enable users to explore sales trends over time and compare regional performance, with filtering by year, month, and region.
 
+For a demonstration of the interactive features and filtering options on this page, see the [Sales Overview Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Sales_Overview_Demo.md).
+
 <img width="1660" height="740" alt="Sales_Overview" src="https://github.com/user-attachments/assets/258a4167-ef4a-46a7-b06f-648f50ddf85f" />
 
 ### 4.2 Revenue Targets
