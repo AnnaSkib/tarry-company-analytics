@@ -122,6 +122,8 @@ Provides insights into customer activity, revenue contribution, and customer seg
 
 Interactive visualizations enable users to compare revenue and customer distribution across property types and identify the top customers by Net Sales, with filtering by year, month, and property type.
 
+For a demonstration of the interactive features and filtering options on this page, see the [Customers Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Customers_Demo.md).
+
 <img width="1591" height="728" alt="Customers" src="https://github.com/user-attachments/assets/302f9c1a-5b11-41a7-87e7-279b3ace0f9c" />
 
 
