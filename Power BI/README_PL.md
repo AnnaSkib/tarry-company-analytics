@@ -86,7 +86,7 @@ Ponadto kilka miar wykorzystuje wcześniej zdefiniowane miary, co pozwala ponown
 
 Poniższe zrzuty ekranu przedstawiają układ i najważniejsze elementy każdej strony raportu. Bardziej szczegółowy wgląd w funkcje interaktywne, opcje filtrowania i działanie raportu zapewniają nagrania demonstracyjne dostępne w repozytorium.
 
-Ogólną prezentację struktury raportu i nawigacji między jego czterema stronami przedstawia nagranie [Dashboard Navigation demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Dashboard_navigation.md)).
+Ogólną prezentację struktury raportu i nawigacji między jego czterema stronami przedstawia nagranie [Dashboard Navigation demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Dashboard_navigation.md).
 
 ### 4.1 Przegląd sprzedaży
 
