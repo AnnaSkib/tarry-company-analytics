@@ -125,6 +125,8 @@ Strona przedstawia aktywność klientów, ich udział w generowaniu przychodów 
 
 Interaktywne wizualizacje umożliwiają porównywanie przychodów i struktury klientów w poszczególnych typach obiektów, a także identyfikację klientów generujących najwyższe wartości Net Sales. Dostępne są filtry według roku, miesiąca i typu obiektu.
 
+Interaktywne funkcje i opcje filtrowania dostępne na tej stronie przedstawia nagranie [Customers Demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Customers_Demo.md).
+
 <img width="1591" height="728" alt="Customers" src="https://github.com/user-attachments/assets/302f9c1a-5b11-41a7-87e7-279b3ace0f9c" />
 
 ## 5. Kluczowe wnioski biznesowe
