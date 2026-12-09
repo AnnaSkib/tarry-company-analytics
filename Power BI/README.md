@@ -84,6 +84,8 @@ In addition, several measures build on previously defined measures, allowing cal
 
 The following screenshots showcase the layout and key components of each report page. For a more detailed look at the interactive features, filtering options, and report behavior, please refer to the demo recordings included in this repository.
 
+For an overview of the report structure and navigation between its four pages, see the [Dashboard Navigation demo](https://github.com/AnnaSkib/tarry-company-analytics-private/blob/main/Power%20BI/Dashboard_navigation.md)).
+
 ### 4.1 Sales Overview
 
 Provides a consolidated overview of sales performance across the reporting period (2022–2024). The page presents key sales metrics, including Net Sales, Gross Sales, number of transactions, year-over-year and month-over-month growth, and average transaction value.
