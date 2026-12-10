@@ -195,5 +195,5 @@ Tarry Company Analytics to projekt opracowany i zrealizowany samodzielnie od pod
 
 Plik raportu Power BI (`.pbix`) nie jest udostępniony w publicznym repozytorium. Jest to świadoma decyzja związana z ochroną własności intelektualnej oraz autorskich elementów projektu, w tym zaprojektowanego modelu danych i logiki biznesowej.
 
-Aby umożliwić szczegółową ocenę projektu i zastosowanych rozwiązań, repozytorium zawiera zrzuty ekranu raportu, dokumentację techniczną, implementacje SQL i miar DAX oraz nagrania prezentujące interaktywne działanie raportu.
+Aby umożliwić szczegółową ocenę projektu i zastosowanych rozwiązań, repozytorium zawiera zrzuty ekranu raportu, dokumentację techniczną, implementacje SQL i miar DAX oraz nagrania prezentujące interaktywne działanie raportu. Podczas rozmowy rekrutacyjnej dostępna jest również prezentacja interaktywnego raportu na żywo.
 
