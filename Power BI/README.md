@@ -190,7 +190,7 @@ Tarry Company Analytics is an independently conceived and developed project, des
 
 The Power BI report file (.pbix) is intentionally not included in the public repository due to intellectual property protection and the need to safeguard the original project assets, including the custom-designed data model and business logic.
 
-To ensure transparency and enable a thorough review of the work, the repository provides report screenshots, technical documentation, SQL implementations, DAX measures, and interactive demo recordings.
+To ensure transparency and enable a thorough review of the work, the repository provides report screenshots, technical documentation, SQL implementations, DAX measures, and interactive demo recordings. A live interactive walkthrough of the report is also available upon request during interviews.
 
 
 
