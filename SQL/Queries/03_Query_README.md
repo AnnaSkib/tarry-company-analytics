@@ -9,7 +9,7 @@ The objective of this analysis was to examine the relationship between discounts
 
 ## Approach
 
-- Grouping offered discounts into four categories: No Discount (0%), Low Discount (1–5%), Medium Discount (7–10%), and High Discount (12–20%).
+- Grouping offered discounts into four categories: No Discount (0%), Low Discount (greater than 0% up to 5%), Medium Discount (greater than 5% up to 10%), and High Discount (greater than 10% up to 20%).
 - Aggregating the total number of renewal opportunities, successful renewals, and unsuccessful renewals.
 - Calculating the Renewal Conversion Rate for each discount group.
 - Comparing results for the entire 2022–2024 period and for each individual year.
