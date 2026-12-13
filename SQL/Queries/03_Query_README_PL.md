@@ -9,7 +9,7 @@ Celem analizy było sprawdzenie zależności pomiędzy wysokością rabatów ofe
 
 ## Zastosowane podejście
 
-- Podział oferowanych rabatów na cztery grupy: No Discount (0%), Low Discount (1–5%), Medium Discount (7–10%) oraz High Discount (12–20%).
+- Podział oferowanych rabatów na cztery grupy: No Discount (0%), Low Discount (powyżej 0% do 5%), Medium Discount (powyżej 5% do 10%) oraz High Discount (powyżej 10% do 20%).
 - Agregacja liczby wszystkich szans na odnowienie oraz liczby udanych i nieudanych odnowień.
 - Obliczenie wskaźnika Renewal Conversion Rate dla każdej grupy rabatowej.
 - Porównanie wyników dla całego okresu 2022–2024 oraz osobno dla każdego roku.
