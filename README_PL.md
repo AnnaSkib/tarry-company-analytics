@@ -14,6 +14,7 @@ Projekt obejmuje cały proces Business Intelligence — od definiowania wymagań
 
 <img width="1600" height="754" alt="Power BI report preview" src="https://github.com/user-attachments/assets/ab4343d6-2d1b-41af-95e5-4fa628e91d6a" />
 
+[Obejrzyj demonstrację dashboardu](Power%20BI/Dashboard.navigation.mp4)
 
 ## Poznaj projekt
 
