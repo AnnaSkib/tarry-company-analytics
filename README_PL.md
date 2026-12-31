@@ -12,7 +12,7 @@ Projekt odzwierciedla moje doświadczenie zawodowe w obszarach analizy biznesowe
 
 Projekt obejmuje cały proces Business Intelligence — od definiowania wymagań biznesowych i projektowania relacyjnej bazy danych, przez transformację danych, modelowanie analityczne i analizę biznesową, aż po interaktywne raportowanie.
 
-[▶ Obejrzyj demonstrację dashboardu](https://github.com/user-attachments/assets/4073f48b-2747-4aa0-b03e-eb5706cb0521)
+[▶ Obejrzyj demonstrację dashboardu](https://github.com/AnnaSkib/tarry-company-analytics/blob/main/Power%20BI/Dashboard_navigation.md)
 
 <img width="1600" height="754" alt="Power BI report preview" src="https://github.com/user-attachments/assets/ab4343d6-2d1b-41af-95e5-4fa628e91d6a" />
 
