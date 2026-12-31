@@ -12,6 +12,8 @@ The project reflects my professional experience in business analysis, sales oper
 
 The project covers the entire Business Intelligence workflow, from defining business requirements and designing a relational database to data transformation, analytical modeling, business analysis, and interactive reporting.
 
+[▶ Watch the Dashboard Demo](https://github.com/AnnaSkib/tarry-company-analytics/blob/main/Power%20BI/Dashboard_navigation.md)
+
 <img width="1600" height="754" alt="Power BI report preview" src="https://github.com/user-attachments/assets/9c2e8958-f618-4e15-8958-3949d992bedc" />
 
 
